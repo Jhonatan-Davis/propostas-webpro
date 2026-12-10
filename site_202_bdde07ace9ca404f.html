@@ -1,0 +1,1223 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head><meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alexandre Lopes | TransformAÇÃOale – Avaliação Física e Treinos Personalizados — Personal Trainer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        /* Requested Color Palette */
+        --bg-page: #121212;
+        --bg-soft: #1e1e1e;
+        --bg-deep: #000000;
+        --bg-deep-2: #111111;
+        --ink: #f5f5f5;
+        --ink-soft: #b0b0b0;
+        --on-deep: #ffffff;
+        --on-deep-soft: #cccccc;
+        --gold: #c08605;
+        --line: #333333;
+        --line-deep: #222222;
+
+        /* Typography & Spacing */
+        --font-main: "Instrument Sans", system-ui, sans-serif;
+        --font-display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+        --container-width: 1200px;
+        --header-h: 72px;
+        --chrome-h: 112px; /* banner + header; recalculado via JS */
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: var(--font-main);
+        background-color: var(--bg-page);
+        color: var(--ink);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      .wrap {
+        max-width: var(--container-width);
+        margin: 0 auto;
+        padding: 0 5%;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: var(--font-display);
+        line-height: 1.05;
+        font-weight: 800;
+        color: var(--on-deep);
+      }
+
+      p {
+        color: var(--ink-soft);
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        object-fit: cover;
+      }
+
+      .btn {
+        display: inline-block;
+        background-color: var(--gold);
+        color: var(--on-deep);
+        padding: 1.2rem 2.5rem;
+        border-radius: 4px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        border: none;
+      }
+
+      .btn:hover {
+        background-color: #e64a19;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(192, 134, 5, 0.2);
+      }
+
+      .trial-banner {
+        background-color: var(--gold);
+        color: var(--on-deep);
+        text-align: center;
+        padding: 10px 16px;
+        font-size: 0.85rem;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+      }
+
+      .trial-banner svg {
+        width: 14px;
+        height: 14px;
+        flex: none;
+      }
+
+      .contact-list {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1rem 2.5rem;
+        margin: 0 auto 2.5rem auto;
+        max-width: 700px;
+      }
+
+      .contact-list li {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        color: var(--ink-soft);
+        font-size: 1rem;
+      }
+
+      .contact-list svg {
+        width: 18px;
+        height: 18px;
+        color: var(--gold);
+        flex: none;
+      }
+
+      .section-header {
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto 4rem auto;
+      }
+
+      .section-header h2 {
+        font-size: clamp(2.6rem, 5vw, 3.6rem);
+        margin-bottom: 1rem;
+      }
+
+      .testimonials-section {
+        padding: 6rem 0;
+        background-color: var(--bg-page);
+        border-top: 1px solid var(--line);
+      }
+
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+      }
+
+      .testimonials-grid > * {
+        margin: 0;
+        background-color: var(--bg-soft);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 2.5rem;
+      }
+
+      .testimonials-grid p {
+        font-style: italic;
+        margin-bottom: 1rem;
+      }
+
+      .testimonials-grid strong,
+      .testimonials-grid footer,
+      .testimonials-grid cite,
+      .testimonials-grid span {
+        color: var(--gold);
+        font-size: 0.9rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .testimonials-grid > * {
+        position: relative;
+        overflow: hidden;
+        transition:
+          transform 0.3s ease,
+          border-color 0.3s ease;
+      }
+
+      .testimonials-grid > *::before {
+        content: "\201C";
+        position: absolute;
+        top: 2px;
+        right: 16px;
+        font-size: 4.5rem;
+        line-height: 1;
+        color: var(--gold);
+        opacity: 0.25;
+        pointer-events: none;
+      }
+
+      .testimonials-grid > *:hover {
+        transform: translateY(-4px);
+        border-color: var(--gold);
+      }
+
+      /* ---------- FAQ ---------- */
+      .faq {
+        padding: 6rem 0;
+        background-color: var(--bg-page);
+        border-top: 1px solid var(--line);
+      }
+
+      .faq-list {
+        max-width: 780px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .faq-item {
+        background-color: var(--bg-soft);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      .faq-item summary {
+        list-style: none;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        padding: 18px 22px;
+        font-weight: 700;
+        font-size: 1rem;
+        color: var(--on-deep);
+        transition: border-color 0.2s ease;
+      }
+
+      .faq-item summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .faq-chevron {
+        width: 16px;
+        height: 16px;
+        color: var(--gold);
+        flex: none;
+        transition: transform 0.25s ease;
+      }
+
+      .faq-item[open] .faq-chevron {
+        transform: rotate(180deg);
+      }
+
+      .faq-answer {
+        padding: 0 22px 18px;
+        color: var(--ink-soft);
+        font-size: 0.95rem;
+        line-height: 1.65;
+      }
+
+      .faq-answer p {
+        margin: 0;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        background-color: rgba(17, 17, 17, 0.95);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+        z-index: 1000;
+        transition: all 0.3s ease;
+      }
+
+      nav {
+        display: flex;
+        gap: 1.5rem;
+        justify-content: space-between;
+        align-items: center;
+        height: var(--header-h);
+      }
+
+      .logo {
+        font-family: var(--font-display);
+        font-size: clamp(1.2rem, 1.7vw, 1.9rem);
+        line-height: 1.1;
+        min-width: 0;
+        max-height: 2.2em;
+        overflow: hidden;
+        font-weight: 900;
+        color: var(--gold);
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+      }
+
+      .logo span {
+        color: var(--on-deep);
+      }
+
+      .nav-links {
+        display: flex;
+        flex-shrink: 0;
+        gap: clamp(0.8rem, 1.6vw, 2.5rem);
+        align-items: center;
+      }
+
+      .nav-links a.btn,
+      .nav-links a.btn:hover {
+        color: var(--on-deep);
+      }
+
+      .nav-links a:not(.btn) {
+        color: var(--on-deep-soft);
+      }
+
+      .nav-links a {
+        white-space: nowrap;
+        font-weight: 500;
+        font-size: clamp(0.75rem, 1vw, 0.95rem);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: color 0.3s ease;
+      }
+
+      .nav-links a:not(.btn):hover {
+        color: var(--gold);
+      }
+
+      .menu-toggle {
+        display: none;
+        flex-direction: column;
+        gap: 6px;
+        cursor: pointer;
+      }
+
+      .menu-toggle span {
+        width: 30px;
+        height: 3px;
+        background-color: var(--on-deep);
+        transition: all 0.3s ease;
+      }
+
+      /* ---------- HERO ---------- */
+      .hero {
+        --cut: 7rem;
+        --hero-clip: polygon(var(--cut) 0, 100% 0, 100% 100%, 0 100%);
+        --edge: calc((100vw - min(var(--container-width), 100vw)) / 2 + 5vw);
+        position: relative;
+        display: flex;
+        align-items: center;
+        min-height: calc(100vh - var(--chrome-h));
+        min-height: calc(100svh - var(--chrome-h));
+        padding: 0;
+        overflow: hidden;
+        background-color: var(--bg-page);
+      }
+
+      .hero-grid {
+        width: 100%;
+        display: block;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: calc(50vw - var(--edge) - 2rem);
+        padding-block: clamp(2rem, 6svh, 5rem);
+      }
+
+      .hero-content h1 {
+        font-size: clamp(2.75rem, min(5.8vw, 9.5svh), 5.25rem);
+        font-weight: 900;
+        line-height: 0.94;
+        letter-spacing: -0.005em;
+        margin-bottom: clamp(1rem, 3svh, 1.75rem);
+        text-wrap: balance;
+      }
+
+      .hero-content p {
+        font-size: clamp(1rem, 1.35vw, 1.15rem);
+        max-width: 30rem;
+        margin-bottom: clamp(1.25rem, 4svh, 2.25rem);
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 1rem 1.75rem;
+      }
+
+      .link-quiet {
+        font-weight: 600;
+        color: var(--on-deep);
+        padding-bottom: 3px;
+        border-bottom: 2px solid var(--line);
+        transition: border-color 0.25s ease;
+      }
+
+      .link-quiet:hover,
+      .link-quiet:focus-visible {
+        border-color: var(--gold);
+      }
+
+      .hero-content .hero-note {
+        font-size: 0.9rem;
+        max-width: none;
+        margin: clamp(1.25rem, 4svh, 2.25rem) 0 0;
+      }
+
+      /* Foto sangrando até a borda, com corte diagonal e faixa laranja */
+      .hero-media {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 50%;
+        z-index: 1;
+      }
+
+      .hero-slab {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: -1.25rem;
+        background-color: var(--gold);
+        clip-path: var(--hero-clip);
+      }
+
+      .hero-image {
+        position: absolute;
+        inset: 0;
+        clip-path: var(--hero-clip);
+        background: repeating-linear-gradient(
+          115deg,
+          var(--bg-soft) 0 14px,
+          #191919 14px 28px
+        );
+      }
+
+      .hero-image img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .hero-image img[src=""] {
+        display: none;
+      }
+
+      @media (max-width: 860px) {
+        .hero {
+          --cut: 3.5rem;
+          --hero-clip: polygon(0 var(--cut), 100% 0, 100% 100%, 0 100%);
+          display: block;
+        }
+
+        .hero-grid {
+          display: flex;
+          flex-direction: column;
+          min-height: calc(100vh - var(--chrome-h));
+          min-height: calc(100svh - var(--chrome-h));
+        }
+
+        .hero-content {
+          max-width: none;
+          padding-block: 2.25rem 1.5rem;
+        }
+
+        .hero-media {
+          position: relative;
+          inset: auto;
+          width: auto;
+          flex: 1 1 auto;
+          min-height: 16rem;
+          margin: 0.75rem -5vw 0;
+        }
+
+        .hero-slab {
+          inset: -0.75rem 0 0 0;
+        }
+      }
+
+      @media (max-height: 720px) {
+        .hero-content .hero-note {
+          display: none;
+        }
+      }
+
+      /* Uma única entrada orquestrada ao carregar a página */
+      @media (prefers-reduced-motion: no-preference) {
+        @keyframes hero-wipe {
+          from {
+            clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+          }
+          to {
+            clip-path: var(--hero-clip);
+          }
+        }
+
+        @keyframes hero-rise {
+          from {
+            opacity: 0;
+            transform: translateY(18px);
+          }
+          to {
+            opacity: 1;
+            transform: none;
+          }
+        }
+
+        .hero-slab {
+          animation: hero-wipe 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+        }
+
+        .hero-image {
+          animation: hero-wipe 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s both;
+        }
+
+        .hero-content > * {
+          animation: hero-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+        }
+        .hero-content > :nth-child(1) {
+          animation-delay: 0.1s;
+        }
+        .hero-content > :nth-child(2) {
+          animation-delay: 0.2s;
+        }
+        .hero-content > :nth-child(3) {
+          animation-delay: 0.3s;
+        }
+        .hero-content > :nth-child(4) {
+          animation-delay: 0.4s;
+        }
+      }
+
+      .stats {
+        background-color: var(--bg-deep);
+        padding: 5rem 0;
+        border-top: 1px solid var(--line-deep);
+        border-bottom: 1px solid var(--line-deep);
+      }
+
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        text-align: center;
+      }
+
+      .stat-item h3 {
+        font-size: 4.5rem;
+        color: var(--gold);
+        margin-bottom: 0.5rem;
+        font-weight: 900;
+      }
+
+      .stat-item p {
+        font-size: 1rem;
+        color: var(--on-deep-soft);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-weight: 500;
+      }
+
+      .about {
+        padding: 8rem 0;
+        background-color: var(--bg-soft);
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5rem;
+        align-items: center;
+      }
+
+      .about-image img {
+        border-radius: 8px;
+        width: 100%;
+        height: 550px;
+        filter: grayscale(20%);
+      }
+
+      .about-content h2 {
+        font-size: clamp(2.8rem, 5vw, 3.8rem);
+        margin-bottom: 1.5rem;
+      }
+
+      .about-content p {
+        margin-bottom: 1.5rem;
+        font-size: 1.1rem;
+      }
+
+      .services {
+        padding: 8rem 0;
+        background-color: var(--bg-page);
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+      }
+
+      .service-card {
+        background-color: var(--bg-soft);
+        padding: 3.5rem 2.5rem;
+        border-radius: 8px;
+        border: 1px solid var(--line);
+        transition: all 0.4s ease;
+        text-align: left;
+      }
+
+      .service-card:hover {
+        transform: translateY(-10px);
+        border-color: var(--gold);
+        background-color: var(--bg-deep-2);
+      }
+
+      .service-icon {
+        font-size: 2.5rem;
+        color: var(--gold);
+        margin-bottom: 1.5rem;
+      }
+
+      .service-card h3 {
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+        color: var(--on-deep);
+      }
+
+      .gallery {
+        padding: 6rem 0;
+        background-color: var(--bg-deep);
+        border-top: 1px solid var(--line);
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1rem;
+      }
+
+      .gallery-item {
+        position: relative;
+        overflow: hidden;
+        border-radius: 4px;
+        aspect-ratio: 1;
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 100%;
+        transition: transform 0.6s ease;
+      }
+
+      .gallery-grid > img {
+        width: 100%;
+        aspect-ratio: 1;
+        object-fit: cover;
+        border-radius: 4px;
+        transition: transform 0.6s ease;
+      }
+
+      .gallery-grid > img:hover {
+        transform: scale(1.08);
+      }
+
+      .gallery-item:hover img {
+        transform: scale(1.08);
+      }
+
+      .cta {
+        position: relative;
+        overflow: hidden;
+        background-color: var(--bg-soft);
+        padding: 8rem 0;
+        text-align: center;
+        border-top: 1px solid var(--line);
+      }
+
+      .contact-map-layer {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
+      }
+
+      .contact-map-layer iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+        filter: grayscale(1) contrast(0.95);
+        opacity: 0.35;
+        transition:
+          opacity 0.6s ease,
+          filter 0.6s ease;
+      }
+
+      .cta:hover .contact-map-layer iframe {
+        opacity: 0.5;
+        filter: grayscale(0.35);
+      }
+
+      .contact-fade {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(30, 30, 30, 0.88) 0%,
+          rgba(30, 30, 30, 0.75) 50%,
+          rgba(30, 30, 30, 0.88) 100%
+        );
+      }
+
+      .cta > .wrap {
+        position: relative;
+        z-index: 1;
+      }
+
+      .cta h2 {
+        font-size: clamp(2.9rem, 6vw, 4.4rem);
+        margin-bottom: 1.5rem;
+      }
+
+      .cta p {
+        font-size: 1.2rem;
+        margin-bottom: 2.5rem;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      footer {
+        background-color: var(--bg-deep);
+        padding: 4rem 0;
+        border-top: 1px solid var(--line-deep);
+        text-align: center;
+      }
+
+      footer p {
+        font-size: 0.9rem;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition:
+          opacity 0.8s ease-out,
+          transform 0.8s ease-out;
+      }
+
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (max-width: 1024px) {
+        .about-grid {
+          gap: 3rem;
+        }
+        .about-image img {
+          height: 500px;
+        }
+        .gallery-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .nav-links {
+          position: absolute;
+          top: var(--header-h);
+          left: 0;
+          width: 100%;
+          background-color: var(--bg-deep-2);
+          flex-direction: column;
+          padding: 2rem 0;
+          gap: 1.5rem;
+          border-bottom: 1px solid var(--line);
+          clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+          transition: clip-path 0.4s ease-in-out;
+        }
+
+        .nav-links.active {
+          clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        }
+
+        .menu-toggle {
+          display: flex;
+        }
+
+        /* Hamburger animation */
+        .menu-toggle.active span:nth-child(1) {
+          transform: translateY(9px) rotate(45deg);
+        }
+        .menu-toggle.active span:nth-child(2) {
+          opacity: 0;
+        }
+        .menu-toggle.active span:nth-child(3) {
+          transform: translateY(-9px) rotate(-45deg);
+        }
+
+        .about-grid {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+
+        .stats-grid {
+          grid-template-columns: 1fr;
+          gap: 3rem;
+        }
+        .services-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .testimonials-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .about,
+        .services,
+        .cta {
+          padding: 5rem 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="trial-banner" id="trialBanner">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle
+          cx="12"
+          cy="13"
+          r="8"
+          stroke="currentColor"
+          stroke-width="1.8"
+        />
+        <path
+          d="M12 9v4l2.5 2.5"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M9 2h6M5 5l1.5 1.5M19 5l-1.5 1.5"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        />
+      </svg>
+      <span id="trialBannerText"
+        >Este site modelo expira em 7 dias</span
+      >
+    </div>
+
+    <header>
+      <div class="wrap">
+        <nav>
+          <div class="logo">Alexandre Lopes | <span>TransformAÇÃOale</span></div>
+          <div class="nav-links">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#galeria">Resultados</a>
+            <a href="#faq">Dúvidas</a>
+            <a href="https://wa.me/5521969079892" class="btn" style="padding: 0.8rem 1.5rem"
+              >Agendar</a
+            >
+          </div>
+          <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section id="inicio" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-content">
+          <h1>Avaliação física e treinos personalizados com Alexandre Lopes.</h1>
+          <p>Treino individualizado, periodização técnica e acompanhamento focado em metas reais com o personal trainer Alexandre Lopes na TransformAÇÃOale.</p>
+          <div class="hero-actions">
+            <a href="https://wa.me/5521969079892" class="btn">Agendar avaliação</a>
+            <a href="#servicos" class="link-quiet">Ver serviços</a>
+          </div>
+          <p class="hero-note">Evolução constante com planejamento de treino exclusivo.</p>
+        </div>
+        <div class="hero-media">
+          <div class="hero-slab" aria-hidden="true"></div>
+          <div class="hero-image">
+            <img
+              src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R1612h0ibmqkxrWVSbROH8C3JoIUwjTQJ1nbq5WEPR8U2FTpNMkQLMpiGnWUEZtwVMx1NA6AXFBGMaa-KT1yzqldA236F7_BNd_JakEpPxKRCXHBGFoueokM4k1LLbEbJ_pYeIo90IYbOc=w1600"
+              alt="Alexandre Lopes Personal Trainer com sua marca e vestindo camiseta preta de treino"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="sobre" class="about">
+      <div class="wrap about-grid">
+        <div class="about-image reveal">
+          <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R2-jPgsNLHZam3dJkUl8rnIjdxT_EgHlXzuqUwmKwTNi1hmLZ3nYSk-gySUqEcqbFNA40rjVx2P4UI4MVO1n1y4rVvWa2FBfnZQYpXbiK0jRJFhOMXXdCicVOLk_2p5sy-Hou4TP2dO3hK=w1600" alt="Aluna treinando e tirando foto no espelho da academia" loading="lazy" />
+        </div>
+        <div class="about-content reveal">
+          <span
+            class="tagline"
+            style="
+              color: var(--gold);
+              text-transform: uppercase;
+              letter-spacing: 2px;
+              font-size: 0.9rem;
+              font-weight: 700;
+              margin-bottom: 1rem;
+              display: block;
+            "
+            >Metodologia Personalizada</span
+          >
+          <h2>Metodologia de Treino e Avaliação Física.</h2>
+          <p>
+            O trabalho de Alexandre Lopes na TransformAÇÃOale une avaliação física rigorosa e treinos personalizados montados de acordo com as necessidades e objetivos individuais.
+          </p>
+          <p>
+            Localizado no Edifício Avenida Central - Av. Rio Branco, 156 - Sl 725 - Centro, Rio de Janeiro - RJ, 20040-003, o trabalho de personal trainer inclui periodização detalhada, treino funcional e acompanhamento constante para orientar sua rotina de exercícios com segurança.
+          </p>
+          <a href="https://wa.me/5521969079892" class="btn" style="margin-top: 1rem"
+            >Falar pelo WhatsApp</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="services">
+      <div class="wrap">
+        <div class="section-header reveal">
+          <h2>Serviços de Personal Trainer</h2>
+          <p>
+            Programas desenvolvidos para atender suas metas com planejamento técnico e acompanhamento individual.
+          </p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="service-icon">📋</div>
+            <h3>Avaliação Física</h3>
+            <p>
+              Análise de composição corporal e postura para direcionar a montagem de treinos com precisão. Consulte pelo WhatsApp.
+            </p>
+          </div>
+          <div class="service-card reveal" style="transition-delay: 0.2s">
+            <div class="service-icon">🏋️‍♂️</div>
+            <h3>Treino Personalizado & Periodização</h3>
+            <p>
+              Exercícios orientados individualmente com periodização estruturada para ganhos contínuos. Consulte pelo WhatsApp.
+            </p>
+          </div>
+          <div class="service-card reveal" style="transition-delay: 0.4s">
+            <div class="service-icon">📱</div>
+            <h3>Treino Online & Acompanhamento Semanal</h3>
+            <p>
+              Planos de treino online e acompanhamento semanal com ajustes de rotina e suporte direto. Consulte pelo WhatsApp.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="gallery">
+      <div class="wrap">
+        <div class="section-header reveal" style="margin-bottom: 3rem">
+          <h2 style="color: var(--on-deep)">Registro de Treinos</h2>
+        </div>
+      </div>
+      <div class="wrap gallery-grid"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RuB_E6s4TZokmrikSoopwiraMjKUGf9cKfI95YBAPSH6GlzcgBlsEyIxgszQUHwtTQ4RPXe9oNJ9d6sMzXm6P5_cVrWn9cCrkmiKXiVp5VGKF3rftOZaibGGCykJgzB0qe-mmlPWUqxkCn=w1600" alt="Alexandre Lopes | TransformAÇÃOale – Avaliação Física e Treinos Personalizados — foto 3" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q0xD9WJ2pELJB8mDWZotS45hmZeDOVAHMi3_zp-3_ZiQyMpncvBh3IJon0Yq0LM_koZHpuCZKw52gRDttWPqpOvK9n2qIoasWo_ZLbmjaZstPgW95-MaCpSKUMu_hAcoHmCxwn3Pr6HZBG=w1600" alt="Alexandre Lopes | TransformAÇÃOale – Avaliação Física e Treinos Personalizados — foto 4" loading="lazy"></div>
+    </section>
+
+    
+
+    <section id="faq" class="faq">
+      <div class="wrap">
+        <div class="section-header reveal">
+          <h2>Perguntas Frequentes</h2>
+          <p>Tire suas dúvidas sobre os serviços de Alexandre Lopes | TransformAÇÃOale.</p>
+        </div>
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>
+              Como funciona o agendamento da avaliação física?
+              <svg
+                class="faq-chevron"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                O agendamento da avaliação física é feito diretamente com Alexandre Lopes. Para verificar horários e etapas, consulte pelo WhatsApp.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              Como são organizados o treino personalizado e a periodização?
+              <svg
+                class="faq-chevron"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Os treinos são elaborados com periodização específica conforme seus objetivos e histórico de treino. Para saber mais detalhes, consulte pelo WhatsApp.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              É possível fazer treino online e acompanhamento semanal?
+              <svg
+                class="faq-chevron"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Sim, oferecemos opções de treino online com acompanhamento semanal constante. Para entender os formatos de atendimento, consulte pelo WhatsApp.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              Quais são os valores e formas de pagamento dos treinos?
+              <svg
+                class="faq-chevron"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Para informações detalhadas sobre pacotes, serviços e condições de pagamento, consulte pelo WhatsApp.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="cta">
+      <div class="contact-map-layer" aria-hidden="true">
+        <iframe src="https://maps.google.com/maps?q=Edif%C3%ADcio%20Avenida%20Central%20-%20Av.%20Rio%20Branco%2C%20156%20-%20Sl%20725%20-%20Centro%2C%20Rio%20de%20Janeiro%20-%20RJ%2C%2020040-003&amp;hl=pt-BR&amp;z=15&amp;output=embed" title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <div class="contact-fade"></div>
+      </div>
+      <div class="wrap reveal">
+        <h2>Inicie seu acompanhamento personalizado</h2>
+        <p>
+          Entre em contato com Alexandre Lopes | TransformAÇÃOale – Avaliação Física e Treinos Personalizados para definir seu programa de treinamento.
+        </p>
+        <ul class="contact-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"
+                stroke="currentColor"
+                stroke-width="1.6"
+              /></svg
+            >(21) 96907-9892
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"
+                stroke="currentColor"
+                stroke-width="1.6"
+              />
+              <circle
+                cx="12"
+                cy="9.5"
+                r="2.4"
+                stroke="currentColor"
+                stroke-width="1.6"
+              /></svg
+            >Edifício Avenida Central - Av. Rio Branco, 156 - Sl 725 - Centro, Rio de Janeiro - RJ, 20040-003
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none">
+              <circle
+                cx="12"
+                cy="12"
+                r="9"
+                stroke="currentColor"
+                stroke-width="1.6"
+              />
+              <path
+                d="M12 7v5l3.5 2"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              /></svg
+            >Horários: <span data-horario>consulte pelo WhatsApp</span>
+          </li>
+        </ul>
+        <a href="https://wa.me/5521969079892" class="btn">Agendar pelo WhatsApp</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <div class="logo" style="margin-bottom: 1rem; font-size: 1.2rem">
+          Alexandre Lopes | TransformAÇÃOale – Avaliação Física e Treinos Personalizados
+        </div>
+        <p>
+          &copy; 2026 Alexandre Lopes | TransformAÇÃOale – Avaliação Física e Treinos Personalizados. Todos os direitos reservados.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      // Altura real do banner + header, para a hero ocupar exatamente a tela
+      function setChromeHeight() {
+        const banner = document.getElementById("trialBanner");
+        const header = document.querySelector("header");
+        const total =
+          (banner ? banner.offsetHeight : 0) +
+          (header ? header.offsetHeight : 0);
+        document.documentElement.style.setProperty("--chrome-h", total + "px");
+      }
+      setChromeHeight();
+      window.addEventListener("resize", setChromeHeight);
+      window.addEventListener("load", setChromeHeight);
+
+      // Hamburger Menu Logic
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector(".nav-links");
+
+      menuToggle.addEventListener("click", () => {
+        menuToggle.classList.toggle("active");
+        navLinks.classList.toggle("active");
+      });
+
+      // Close mobile menu when clicking a link
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          menuToggle.classList.remove("active");
+          navLinks.classList.remove("active");
+        });
+      });
+
+      // Intersection Observer for Reveal Animations
+      const revealElements = document.querySelectorAll(".reveal");
+
+      const revealOptions = {
+        threshold: 0.15,
+        rootMargin: "0px 0px -50px 0px",
+      };
+
+      const revealOnScroll = new IntersectionObserver(function (
+        entries,
+        observer,
+      ) {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) {
+            return;
+          } else {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, revealOptions);
+
+      revealElements.forEach((el) => {
+        revealOnScroll.observe(el);
+      });
+    </script>
+  </body>
+</html>
