@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="webpro-modelo" content="b" />
+<title>Adriana Palmeiro | Personal Trainer – personal trainer</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%224%22 fill=%22%23141414%22/><path d=%22M7 16h18M10 11v10M22 11v10%22 stroke=%22%23E8501A%22 stroke-width=%223%22 stroke-linecap=%22round%22/></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #f2f1ec;
+    --panel: #ffffff;
+    --ink: #141414;
+    --ink-2: #4d4d4a;
+    --muted: #82827c;
+    --preto: #141414;
+    --gold: #5a85c8;
+    --gold-soft: #e1e9f5;
+    --line: rgba(20, 20, 20, 0.1);
+    --line-2: rgba(20, 20, 20, 0.2);
+    --cond: "Barlow Condensed", "Arial Narrow", sans-serif;
+    --sans: "Barlow", "Segoe UI", sans-serif;
+    --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.6; font-size: 17px; }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  img[src=""] { display: none; }
+  .wrap { width: min(1200px, 100% - 48px); margin: 0 auto; }
+
+  .trial-banner { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 8px 16px;
+    background: var(--preto); color: #e9e8e2; font-size: 13px; }
+  .trial-banner svg { width: 16px; height: 16px; flex: none; }
+
+  header { border-bottom: 1px solid var(--line-2); }
+  header .wrap { display: flex; align-items: center; gap: 40px; height: 72px; }
+  .logo { font-family: var(--cond); font-weight: 600; font-size: 26px; letter-spacing: 0.01em; display: flex; align-items: center; gap: 10px; }
+  .logo .barra { width: 20px; height: 4px; background: var(--gold); border-radius: 2px; }
+  nav.links { display: flex; gap: 28px; margin-left: auto; font-size: 15px; font-weight: 500; color: var(--ink-2); }
+  nav.links a:hover { color: var(--ink); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; height: 52px; padding: 0 28px; border-radius: 8px;
+    background: var(--preto); color: #fff; font-weight: 600; font-size: 16px;
+    transition: background-color 0.2s var(--ease), transform 0.2s var(--ease); }
+  .btn:hover { background: #2b2b2b; }
+  .btn:active { transform: scale(0.98); }
+  .btn svg { width: 18px; height: 18px; color: var(--gold); }
+  .link { display: inline-flex; align-items: center; height: 52px; font-weight: 600; border-bottom: 2px solid var(--gold); border-radius: 0; }
+  header .btn { height: 40px; padding: 0 16px; font-size: 15px; }
+  .menu-btn { display: none; margin-left: auto; width: 40px; height: 40px; border: 1px solid var(--line-2); border-radius: 8px;
+    background: none; cursor: pointer; align-items: center; justify-content: center; flex-direction: column; gap: 5px; }
+  .menu-btn span { width: 16px; height: 2px; background: var(--ink); }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+  .hero { padding: 64px 0 96px; }
+  .hero .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .kicker { font-family: var(--cond); font-weight: 600; font-size: 18px; color: var(--ink-2); display: flex; gap: 12px; align-items: center; }
+  .kicker b { color: var(--gold); font-weight: 600; }
+  h1 { font-family: var(--cond); font-weight: 600; font-size: clamp(60px, 8vw, 116px); line-height: 0.92; letter-spacing: -0.01em; margin: 20px 0 28px; }
+  .hero p.lede { font-size: 19px; color: var(--ink-2); max-width: 34ch; }
+  .acoes { display: flex; gap: 28px; align-items: center; margin-top: 40px; flex-wrap: wrap; }
+  .hero-foto { position: relative; aspect-ratio: 4 / 5; border-radius: 8px; overflow: hidden; background: #dcdbd4; }
+  .hero-foto img { width: 100%; height: 100%; object-fit: cover; }
+  .ficha { position: absolute; left: 20px; bottom: 20px; width: min(300px, calc(100% - 40px)); background: var(--panel);
+    border-radius: 8px; padding: 16px 20px; box-shadow: 0 16px 32px -16px rgba(0, 0, 0, 0.4); }
+  .ficha .t { font-family: var(--cond); font-weight: 600; font-size: 15px; color: var(--muted); margin-bottom: 4px; }
+  .ficha .r { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 15px; }
+  .ficha .r span:last-child { font-family: var(--cond); font-weight: 600; color: var(--gold); }
+
+  .numeros { background: var(--preto); color: #fff; }
+  .numeros .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+  .numeros div.n { padding: 32px 0; }
+  .numeros strong { display: block; font-family: var(--cond); font-weight: 600; font-size: 56px; line-height: 1; color: var(--gold); font-variant-numeric: tabular-nums; }
+  .numeros span { color: #bdbcb5; font-size: 15px; }
+
+  section.bloco { padding: 104px 0; }
+  h2 { font-family: var(--cond); font-weight: 600; font-size: clamp(44px, 5.4vw, 76px); line-height: 0.96; }
+  .cab { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 48px; flex-wrap: wrap; }
+  .cab p { color: var(--ink-2); max-width: 42ch; }
+
+  .tabela { background: var(--panel); border: 1px solid var(--line-2); border-radius: 8px; overflow: hidden; }
+  .tabela .row { display: grid; grid-template-columns: 72px 1.1fr 1.4fr; gap: 24px; padding: 24px 28px; border-top: 1px solid var(--line); align-items: baseline; }
+  .tabela .row:first-child { border-top: 0; }
+  .tabela .row.head { padding: 14px 28px; background: #f7f6f2; font-family: var(--cond); font-weight: 600; font-size: 15px; color: var(--muted); }
+  .tabela .num { font-family: var(--cond); font-weight: 600; font-size: 28px; color: var(--gold); line-height: 1; }
+  .tabela h3 { font-family: var(--cond); font-weight: 600; font-size: 28px; line-height: 1.05; }
+  .tabela p { color: var(--ink-2); }
+
+  .sobre .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+  .sobre-foto { aspect-ratio: 1; border-radius: 8px; overflow: hidden; background: #dcdbd4; }
+  .sobre-foto img { width: 100%; height: 100%; object-fit: cover; }
+  .sobre p { color: var(--ink-2); margin-top: 20px; max-width: 52ch; }
+  .registro { margin-top: 24px; font-family: var(--cond); font-weight: 600; font-size: 18px; color: var(--ink-2); }
+  .metodo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 36px; }
+  .metodo div { border-top: 3px solid var(--preto); padding-top: 12px; }
+  .metodo div:first-child { border-color: var(--gold); }
+  .metodo b { display: block; font-family: var(--cond); font-weight: 600; font-size: 22px; }
+  .metodo span { font-size: 15px; color: var(--ink-2); }
+
+  .gallery-section { background: var(--preto); color: #fff; }
+  .gallery-section h2 { color: #fff; }
+  .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .gallery-grid > img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 4px; }
+
+  .faq-list { border-top: 2px solid var(--preto); }
+  .faq-item { border-bottom: 1px solid var(--line-2); }
+  .faq-item summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr 24px; gap: 16px; align-items: center;
+    padding: 24px 0; font-family: var(--cond); font-weight: 600; font-size: 26px; line-height: 1.1; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-chevron { width: 20px; height: 20px; color: var(--gold); transition: transform 0.2s var(--ease); }
+  .faq-item[open] .faq-chevron { transform: rotate(45deg); }
+  .faq-answer { padding-bottom: 24px; color: var(--ink-2); max-width: 64ch; }
+
+  .contact { padding: 0 0 104px; }
+  .contato-bloco { display: grid; grid-template-columns: 1.1fr 0.9fr; border-radius: 8px; overflow: hidden; background: var(--preto); color: #fff; }
+  .contato-texto { padding: 56px; }
+  .contato-texto h2 { color: #fff; }
+  .contact-list { list-style: none; margin: 32px 0 40px; display: grid; gap: 14px; }
+  .contact-list li { display: flex; gap: 12px; color: #d6d5ce; }
+  .contact-list svg { width: 18px; height: 18px; margin-top: 4px; color: var(--gold); flex: none; }
+  .contato-texto .btn { background: #fff; color: var(--preto); }
+  .contato-texto .btn:hover { background: #e9e8e2; }
+  .contact-map-layer { position: relative; min-height: 380px; background: #2a2a2a; }
+  .contact-map-layer iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: grayscale(1) contrast(1.05); }
+  .contact-fade { position: absolute; inset: 0; pointer-events: none; }
+
+  footer { border-top: 1px solid var(--line-2); padding: 28px 0; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+  @media (max-width: 900px) {
+    body { font-size: 16px; }
+    .wrap { width: min(1200px, 100% - 40px); }
+    nav.links, header .btn { display: none; }
+    .menu-btn { display: flex; }
+    header { position: relative; }
+    nav.links.aberto { display: flex; position: absolute; top: 72px; left: 0; right: 0; z-index: 20; flex-direction: column; gap: 0;
+      background: var(--bg); border-bottom: 1px solid var(--line-2); padding: 8px 20px 16px; }
+    nav.links.aberto a { padding: 12px 0; border-bottom: 1px solid var(--line); }
+    .hero { padding: 32px 0 72px; }
+    .hero .wrap, .sobre .wrap, .contato-bloco { grid-template-columns: 1fr; gap: 40px; }
+    section.bloco { padding: 80px 0; }
+    .tabela .row { grid-template-columns: 44px 1fr; gap: 8px 16px; padding: 20px; }
+    .tabela .row p { grid-column: 2; }
+    .tabela .row.head { display: none; }
+    .metodo { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; }
+    .contato-texto { padding: 32px 24px; }
+    .contact-map-layer { min-height: 280px; }
+  }
+</style>
+</head>
+<body>
+<div class="trial-banner" id="trialBanner">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
+  <span id="trialBannerText">Este site modelo expira em 7 dias</span>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio"><span class="barra" aria-hidden="true"></span>Adriana Palmeiro | Personal Trainer</a>
+    <nav class="links" id="menu">
+      <a href="#servicos">Treinos</a>
+      <a href="#sobre">Método</a>
+      <a href="#galeria">Fotos</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn" href="https://wa.me/5541999697633">Agendar</a>
+    <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="kicker"><b>01</b>PERSONAL TRAINER</span>
+      <h1>Treinos focados nos seus objetivos de saúde e força</h1>
+      <p class="lede">Acompanhamento individualizado com Adriana Palmeiro em Curitiba. Treinos presenciais e consultoria online adaptados ao seu ritmo.</p>
+      <div class="acoes">
+        <a class="btn" href="https://wa.me/5541999697633">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.2 7.6L3 21l1.9-5.7A8.4 8.4 0 1 1 21 11.5z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a class="link" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+    <div class="hero-foto">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wj6Y25Scth5doJwKUJFV-b5-HSR_pcqWKo-MQH5jiktHwDiqPGW3fZW_HOhoETXHA1dcGC4hsMT28M_IqStRQd_Gmvo_fPfMdux01EkNH2bw84MTp0JA4AkVr-9ghQiom7Q0RrXa8a8ggb3=w1600" alt="Adriana Palmeiro personal trainer sorrindo em pé na academia segurando garrafa de água" fetchpriority="high" />
+      <div class="ficha">
+        <div class="t">Planejamento de Treino</div>
+        <div class="r"><span>Avaliação física</span><span>passo 1</span></div>
+        <div class="r"><span>Periodização individual</span><span>passo 2</span></div>
+        <div class="r"><span>Acompanhamento</span><span>passo 3</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="bloco" id="servicos">
+  <div class="wrap">
+    <div class="cab">
+      <h2>Modalidades de Treino</h2>
+      <p>Programas personalizados para o seu condicionamento. Consulte horários e valores pelo WhatsApp.</p>
+    </div>
+    <div class="tabela">
+      <div class="row head"><span>Nº</span><span>Modalidade</span><span>Como funciona</span></div>
+      <div class="row"><span class="num">01</span><h3>Treino personalizado</h3><p>Orientação presencial focada na postura correta, execução segura e progressão constante dos exercícios.</p></div>
+      <div class="row"><span class="num">02</span><h3>Avaliação física</h3><p>Análise de mobilidade e necessidades individuais para orientar com precisão o plano de treino.</p></div>
+      <div class="row"><span class="num">03</span><h3>Treino online e Periodização</h3><p>Planejamento completo com rotinas estruturadas e acompanhamento remoto para treinar onde quiser.</p></div>
+      <div class="row"><span class="num">04</span><h3>Treino funcional e Acompanhamento semanal</h3><p>Exercícios para força e agilidade com suporte frequente para manter a evolução contínua.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco sobre" id="sobre" style="padding-top: 0">
+  <div class="wrap">
+    <div class="sobre-foto"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4dnsFRYJCPv9OkDf4N88zvv9UomoPQZYWV98sGlBBg_5uA7WgTAgUuqdRiqGSCXKU7ByogbYSssvQ8XVMx2uOogaJ3QYhW-Bn_Y0BQvcUYKt-DLoH4OwauS0h1AhPLYkO51fsQgVS50X-7=w1600" alt="Adriana Palmeiro personal trainer em momento de orientação profissional" loading="lazy" /></div>
+    <div>
+      <span class="kicker"><b>02</b>Adriana Palmeiro</span>
+      <h2 style="margin-top: 16px">Treinamento orientado com foco na sua evolução</h2>
+      <p>Com atendimento na Rua Visconde de Nácar, 529 - Mercês, Curitiba - PR, Adriana Palmeiro desenvolve rotinas de exercícios que se ajustam à sua rotina, priorizando técnica, segurança e constância.</p>
+      <div class="metodo">
+        <div><b>Avaliar</b><span>Identificar objetivos e limites</span></div>
+        <div><b>Planejar</b><span>Treinos sob medida com periodização</span></div>
+        <div><b>Acompanhar</b><span>Ajustar cargas e evoluir sempre</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="bloco gallery-section">
+  <div class="wrap">
+    <div class="cab"><h2>No treino</h2></div>
+    <div class="gallery-grid"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6VK3PPJcDU28M8yk_Vob5m9aD7RtwPEJIoRkK-Ii03ehH3QlYBv25xP1nesZ4NuMmOqwV2brmRf3XaURBrhI7EsJwiKJ36aEnjnx5r9xyqaLiswGdVN4Ztx8OGZIRxBzvq7geV=w1600" alt="Adriana Palmeiro | Personal Trainer — foto 3" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6avOkhxW4i7VRzBvXeYNjNTL5axBGKCPktkjjQXFXUBYbIGXmaD1UhFM6vVfPNcNpl3kOraQ8Lxcn5S5_REIb1od5anOfK1B67WqCg0ISBQDZJxVzOw45rt7jf60kZj37AAKlgruZ9wclI=w1600" alt="Adriana Palmeiro | Personal Trainer — foto 4" loading="lazy"></div>
+  </div>
+</section>
+
+
+
+<section class="bloco faq" id="faq">
+  <div class="wrap">
+    <div class="cab"><h2>Dúvidas</h2></div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Como funciona o acompanhamento presencial?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="faq-answer"><p>Os treinos presenciais com Adriana Palmeiro acontecem mediante agendamento, com instrução direta e correção de movimentos a cada sessão.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Como funciona a modalidade de treino online?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="faq-answer"><p>Você recebe seu plano de treino estruturado com periodização e conta com acompanhamento e orientação de dúvidas pelo WhatsApp.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Quais são os horários e valores dos treinos?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="faq-answer"><p>Para consultar valores, modalidades e horários disponíveis, consulte pelo WhatsApp.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Iniciantes podem agendar avaliação física e treino personalizado?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="faq-answer"><p>Sim. O planejamento é adaptado ao nível individual de cada aluno desde o primeiro momento.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <div class="wrap">
+    <div class="contato-bloco">
+      <div class="contato-texto">
+        <h2>Bora começar?</h2>
+        <ul class="contact-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg>(41) 99969-7633</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>Rua Visconde de Nácar, 529 - Mercês, Curitiba - PR, 80410-200</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span>Horários: <span data-horario>consulte pelo WhatsApp</span></span></li>
+        </ul>
+        <a class="btn" href="https://wa.me/5541999697633">Chamar no WhatsApp</a>
+      </div>
+      <div class="contact-map-layer" aria-hidden="true">
+        <iframe src="https://maps.google.com/maps?q=Rua%20Visconde%20de%20N%C3%A1car%2C%20529%20-%20Merc%C3%AAs%2C%20Curitiba%20-%20PR%2C%2080410-200&amp;hl=pt-BR&amp;z=15&amp;output=embed" title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <div class="contact-fade"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Adriana Palmeiro | Personal Trainer</span>
+    <span>personal trainer</span>
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.querySelector(".menu-btn");
+  const menu = document.getElementById("menu");
+  menuBtn.addEventListener("click", () => {
+    menuBtn.setAttribute("aria-expanded", menu.classList.toggle("aberto"));
+  });
+  menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => {
+    menu.classList.remove("aberto");
+    menuBtn.setAttribute("aria-expanded", "false");
+  }));
+</script>
+</body>
+</html>

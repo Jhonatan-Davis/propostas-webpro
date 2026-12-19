@@ -1,0 +1,1038 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head><meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lottus Barbearia Clube – Barbearia</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💈</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;0,900;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #17140f;
+        --bg-alt: #1e1a14;
+        --panel: #242019;
+        --panel-2: #2b2620;
+        --ink: #f1e9d8;
+        --ink-dim: #cdc0a4;
+        --muted: #8d8271;
+        --brass: #c39b53;
+        --brass-soft: #e8c98a;
+        --brass-pale: #f0d9a4;
+        --brass-dim: #7d642f;
+        --red: #9c3b3b;
+        --navy: #33495a;
+        --line: rgba(241, 233, 216, 0.14);
+        --line-strong: rgba(241, 233, 216, 0.28);
+        --shadow: 0 30px 60px -25px rgba(0, 0, 0, 0.65);
+        --radius-lg: 26px;
+        --radius-md: 16px;
+        --radius-sm: 10px;
+        --font-display: "Fraunces", "Iowan Old Style", serif;
+        --font-body: "Manrope", "Segoe UI", sans-serif;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #17140f;
+          --bg-alt: #1e1a14;
+          --panel: #242019;
+          --panel-2: #2b2620;
+          --ink: #f1e9d8;
+          --ink-dim: #cdc0a4;
+          --muted: #8d8271;
+        }
+      }
+      :root[data-theme="dark"] {
+        --bg: #17140f;
+        --bg-alt: #1e1a14;
+        --panel: #242019;
+        --panel-2: #2b2620;
+        --ink: #f1e9d8;
+        --ink-dim: #cdc0a4;
+        --muted: #8d8271;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        * {
+          animation-duration: 0.001ms !important;
+          transition-duration: 0.001ms !important;
+        }
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--font-body);
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .wrap {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 28px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-display);
+        font-weight: 600;
+        margin: 0;
+        color: var(--ink);
+        letter-spacing: -0.01em;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 14px 26px;
+        border-radius: 999px;
+        font-family: var(--font-body);
+        font-weight: 700;
+        font-size: 0.95rem;
+        cursor: pointer;
+        border: 1px solid transparent;
+        transition:
+          transform 0.25s ease,
+          background 0.25s ease,
+          border-color 0.25s ease,
+          color 0.25s ease;
+      }
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+      .btn:focus-visible {
+        outline: 2px solid var(--brass-soft);
+        outline-offset: 3px;
+      }
+      .btn-primary {
+        background: linear-gradient(135deg, var(--brass-soft), var(--brass));
+        color: #1a1610;
+      }
+      .btn-primary:hover {
+        background: linear-gradient(135deg, var(--brass-pale), var(--brass-soft));
+      }
+      .btn-outline {
+        background: transparent;
+        color: var(--ink);
+        border-color: var(--line-strong);
+      }
+      .btn-outline:hover {
+        border-color: var(--brass);
+        color: var(--brass-soft);
+      }
+      .btn-sm {
+        padding: 10px 18px;
+        font-size: 0.85rem;
+      }
+
+      header.site {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(23, 20, 15, 0.86);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      nav.wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 18px;
+        padding-bottom: 18px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--ink);
+      }
+      .brand-mark {
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        background: conic-gradient(
+          from 45deg,
+          var(--red) 0deg 90deg,
+          var(--ink) 90deg 180deg,
+          var(--navy) 180deg 270deg,
+          var(--ink) 270deg 360deg
+        );
+        border: 2px solid var(--brass-dim);
+        flex: none;
+      }
+      .brand small {
+        display: block;
+        font-family: var(--font-body);
+        font-weight: 600;
+        font-size: 0.62rem;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+        margin-top: 2px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 34px;
+        align-items: center;
+      }
+      .nav-links a {
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: var(--ink-dim);
+        position: relative;
+        padding: 4px 0;
+        transition: color 0.2s ease;
+      }
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 100%;
+        bottom: -2px;
+        height: 1px;
+        background: var(--brass);
+        transition: right 0.25s ease;
+      }
+      .nav-links a:hover {
+        color: var(--ink);
+      }
+      .nav-links a:hover::after {
+        right: 0;
+      }
+
+      .nav-cta {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+      }
+      .menu-btn {
+        display: none;
+        background: none;
+        border: none;
+        color: var(--ink);
+        cursor: pointer;
+        padding: 6px;
+      }
+      .menu-btn svg {
+        width: 26px;
+        height: 26px;
+      }
+
+      @media (max-width: 900px) {
+        .nav-links {
+          position: fixed;
+          inset: 70px 0 auto 0;
+          background: var(--bg-alt);
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 0;
+          border-bottom: 1px solid var(--line);
+          transform: translateY(-8px);
+          opacity: 0;
+          pointer-events: none;
+          transition:
+            opacity 0.2s ease,
+            transform 0.2s ease;
+        }
+        .nav-links.open {
+          opacity: 1;
+          transform: translateY(0);
+          pointer-events: auto;
+        }
+        .nav-links a {
+          width: 100%;
+          padding: 16px 28px;
+          border-bottom: 1px solid var(--line);
+        }
+        .menu-btn {
+          display: block;
+        }
+        .nav-cta .btn-outline {
+          display: none;
+        }
+      }
+
+      .hero {
+        position: relative;
+        padding: 96px 0 112px;
+        min-height: min(720px, calc(100vh - 130px));
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        isolation: isolate;
+        --hero-fade-left: 100%;
+        --hero-fade-mid: 82%;
+        --hero-fade-right: 8%;
+        --hero-img-brightness: 0.95;
+        background:
+          radial-gradient(
+            60% 55% at 82% 18%,
+            color-mix(in srgb, var(--brass) 16%, transparent),
+            transparent 70%
+          ),
+          var(--bg);
+      }
+      .hero > .wrap {
+        width: 100%;
+      }
+
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        z-index: -3;
+        pointer-events: none;
+      }
+      .hero-bg img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        filter: grayscale(20%) brightness(var(--hero-img-brightness))
+          contrast(1.05) sepia(0.1);
+      }
+      .hero-fade {
+        position: absolute;
+        inset: 0;
+        z-index: -2;
+        pointer-events: none;
+        background:
+          linear-gradient(
+            90deg,
+            color-mix(in srgb, var(--bg) var(--hero-fade-left), transparent) 0%,
+            color-mix(in srgb, var(--bg) var(--hero-fade-mid), transparent) 40%,
+            color-mix(in srgb, var(--bg) var(--hero-fade-right), transparent)
+              100%
+          ),
+          linear-gradient(180deg, transparent 70%, var(--bg) 100%);
+      }
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background: repeating-linear-gradient(
+          135deg,
+          color-mix(in srgb, var(--ink) 4%, transparent) 0 1px,
+          transparent 1px 22px
+        );
+        -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 60%);
+        mask-image: linear-gradient(90deg, transparent 0%, #000 60%);
+      }
+      .hero-copy {
+        max-width: 640px;
+      }
+
+      @keyframes heroRise {
+        from {
+          opacity: 0;
+          transform: translateY(22px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .hero [data-seq] {
+        opacity: 0;
+        animation: heroRise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+        animation-delay: calc(var(--i, 0) * 110ms + 80ms);
+      }
+
+      .hero-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+        font-family: var(--font-body);
+        font-weight: 700;
+        font-size: 0.74rem;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--brass-soft);
+        margin: 0 0 26px;
+      }
+      .hero-eyebrow::before {
+        content: "";
+        width: 44px;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--brass));
+      }
+      .hero-eyebrow i {
+        font-style: normal;
+        color: var(--brass-dim);
+      }
+
+      .hero h1 {
+        font-size: clamp(2.6rem, 5.6vw, 4.6rem);
+        font-weight: 600;
+        line-height: 1;
+        letter-spacing: -0.025em;
+        margin-bottom: 28px;
+      }
+      .hero h1 .line {
+        display: block;
+      }
+      .hero h1 em {
+        position: relative;
+        display: inline-block;
+        font-style: italic;
+        font-weight: 500;
+        color: var(--brass-soft);
+        padding-bottom: 0.06em;
+      }
+      .hero h1 em svg {
+        position: absolute;
+        left: -2%;
+        bottom: -0.16em;
+        width: 104%;
+        height: 0.32em;
+        color: var(--brass);
+        overflow: visible;
+      }
+      .hero h1 em svg path {
+        stroke-dasharray: 300;
+        stroke-dashoffset: 300;
+        animation: heroStroke 1.1s 0.9s cubic-bezier(0.6, 0, 0.2, 1) forwards;
+      }
+      @keyframes heroStroke {
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+
+      .hero p.lead {
+        font-size: 1.12rem;
+        color: var(--ink-dim);
+        max-width: 48ch;
+        margin-bottom: 36px;
+      }
+      .hero-actions {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .hero-actions .btn {
+        padding: 16px 30px;
+      }
+      .hero-actions .btn svg {
+        width: 18px;
+        height: 18px;
+        transition: transform 0.25s ease;
+      }
+      .hero-actions .btn-primary:hover svg {
+        transform: translateX(4px);
+      }
+
+      section {
+        padding: 96px 0;
+      }
+      .section-head {
+        max-width: 640px;
+        margin-bottom: 56px;
+      }
+      .section-head h2 {
+        font-size: clamp(1.8rem, 3vw, 2.5rem);
+        margin-bottom: 16px;
+      }
+      .section-head p {
+        color: var(--ink-dim);
+        font-size: 1.02rem;
+      }
+
+      .about {
+        background: var(--bg-alt);
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+      .about-grid {
+        display: grid;
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 64px;
+        align-items: center;
+      }
+      .about-photo {
+        position: relative;
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        border: 1px solid var(--line-strong);
+      }
+      .about-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        aspect-ratio: 5/5;
+      }
+      .about-photo .corner {
+        position: absolute;
+        top: 18px;
+        left: 18px;
+        width: 46px;
+        height: 46px;
+        border-top: 2px solid var(--brass);
+        border-left: 2px solid var(--brass);
+      }
+      .about-photo .corner.br {
+        top: auto;
+        left: auto;
+        bottom: 18px;
+        right: 18px;
+        border-top: none;
+        border-left: none;
+        border-bottom: 2px solid var(--brass);
+        border-right: 2px solid var(--brass);
+      }
+      .about-copy h2 {
+        margin-bottom: 20px;
+      }
+      .about-copy p {
+        color: var(--ink-dim);
+        margin-bottom: 20px;
+        max-width: 52ch;
+      }
+      .value-row {
+        display: flex;
+        gap: 28px;
+        flex-wrap: wrap;
+        margin: 28px 0 34px;
+        padding-top: 24px;
+        border-top: 1px solid var(--line);
+      }
+      .value-row div {
+        padding-right: 28px;
+        border-right: 1px solid var(--line);
+      }
+      .value-row div:last-child {
+        border-right: none;
+      }
+      .value-row strong {
+        display: block;
+        font-family: var(--font-display);
+        color: var(--ink);
+        font-size: 1.05rem;
+        margin-bottom: 4px;
+      }
+      .value-row span {
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      .about-actions {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+
+      @media (max-width: 900px) {
+        .about-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2px;
+        background: var(--line);
+        border: 1px solid var(--line);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+      }
+      .service-card {
+        background: var(--panel);
+        padding: 34px 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        transition: background 0.25s ease;
+      }
+      .service-card:hover {
+        background: var(--panel-2);
+      }
+      .service-icon {
+        width: 36px;
+        height: 36px;
+        color: var(--brass-soft);
+      }
+      .service-card h3 {
+        font-size: 1.15rem;
+        font-weight: 600;
+      }
+      .service-card p {
+        color: var(--ink-dim);
+        font-size: 0.92rem;
+        margin: 0;
+        flex: 1;
+      }
+      .service-price {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+        margin-top: auto;
+      }
+      .service-price span {
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        color: var(--brass-soft);
+      }
+      .service-price small {
+        color: var(--muted);
+        font-size: 0.75rem;
+      }
+
+      @media (max-width: 900px) {
+        .services-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .process {
+        background: var(--bg-alt);
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+      .process-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+      }
+      .process-step {
+        position: relative;
+        padding-left: 0;
+      }
+      .process-num {
+        font-family: var(--font-display);
+        font-size: 2.6rem;
+        color: transparent;
+        -webkit-text-stroke: 1.5px var(--brass-dim);
+        line-height: 1;
+        margin-bottom: 18px;
+        display: block;
+      }
+      .process-step h3 {
+        font-size: 1.15rem;
+        margin-bottom: 10px;
+      }
+      .process-step p {
+        color: var(--ink-dim);
+        font-size: 0.94rem;
+        margin: 0;
+      }
+      @media (max-width: 900px) {
+        .process-grid {
+          grid-template-columns: 1fr;
+          gap: 36px;
+        }
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+      .gallery-grid img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        border-radius: var(--radius-md);
+        display: block;
+        background: var(--line);
+      }
+      @media (max-width: 900px) {
+        .gallery-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 640px) {
+        .gallery-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .contact {
+        position: relative;
+        overflow: hidden;
+        background: var(--bg-alt);
+        border-top: 1px solid var(--line);
+      }
+      .contact-map-layer {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
+      }
+      .contact-map-layer iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+        filter: grayscale(1) contrast(0.95);
+        opacity: 0.42;
+        transition:
+          opacity 0.6s ease,
+          filter 0.6s ease;
+      }
+      .contact:hover .contact-map-layer iframe {
+        opacity: 0.62;
+        filter: grayscale(0.35);
+      }
+      .contact-fade {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          90deg,
+          var(--bg-alt) 0%,
+          var(--bg-alt) 28%,
+          rgba(30, 26, 20, 0.9) 48%,
+          rgba(30, 26, 20, 0.45) 75%,
+          rgba(30, 26, 20, 0.15) 100%
+        );
+      }
+      @media (max-width: 900px) {
+        .contact-fade {
+          background: linear-gradient(
+            180deg,
+            rgba(30, 26, 20, 0.82) 0%,
+            rgba(30, 26, 20, 0.9) 60%,
+            rgba(30, 26, 20, 0.94) 100%
+          );
+        }
+      }
+      .contact-grid {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        grid-template-columns: 1fr 0.9fr;
+        gap: 60px;
+        align-items: flex-start;
+      }
+      .contact-info h2 {
+        margin-bottom: 18px;
+      }
+      .contact-info p {
+        color: var(--ink-dim);
+        max-width: 48ch;
+        margin-bottom: 32px;
+      }
+      .info-list {
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+        margin-bottom: 34px;
+      }
+      .info-item {
+        display: flex;
+        gap: 16px;
+      }
+      .info-item svg {
+        width: 22px;
+        height: 22px;
+        color: var(--brass-soft);
+        flex: none;
+        margin-top: 2px;
+      }
+      .info-item strong {
+        display: block;
+        font-size: 0.92rem;
+        color: var(--ink);
+        margin-bottom: 2px;
+      }
+      .info-item span {
+        font-size: 0.88rem;
+        color: var(--ink-dim);
+      }
+      .hours-card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--radius-md);
+        padding: 28px;
+      }
+      .hours-card h3 {
+        font-size: 1.05rem;
+        margin-bottom: 18px;
+      }
+      .hours-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 0.9rem;
+      }
+      .hours-row:last-child {
+        border-bottom: none;
+      }
+      .hours-row span:first-child {
+        color: var(--ink-dim);
+      }
+      .hours-row span:last-child {
+        color: var(--ink);
+        font-weight: 600;
+      }
+      @media (max-width: 900px) {
+        .contact-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+      }
+
+      .faq-list {
+        max-width: 780px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .faq-item {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--radius-sm);
+        overflow: hidden;
+      }
+      .faq-item summary {
+        list-style: none;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        padding: 18px 22px;
+        font-weight: 600;
+        font-size: 0.96rem;
+        color: var(--ink);
+        transition: background 0.2s ease;
+      }
+      .faq-item summary:hover {
+        background: var(--panel-2);
+      }
+      .faq-chevron {
+        width: 16px;
+        height: 16px;
+        color: var(--brass-soft);
+        flex: none;
+        transition: transform 0.25s ease;
+      }
+      .faq-item[open] .faq-chevron {
+        transform: rotate(180deg);
+      }
+      .faq-answer {
+        padding: 0 22px 18px;
+        color: var(--ink-dim);
+        font-size: 0.92rem;
+        line-height: 1.6;
+      }
+
+      footer.site-footer {
+        padding: 44px 0;
+        border-top: 1px solid var(--line);
+      }
+      .footer-grid {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+      .footer-social {
+        display: flex;
+        gap: 14px;
+      }
+      .footer-social a {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        border: 1px solid var(--line-strong);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--ink-dim);
+        transition: border-color 0.2s ease, color 0.2s ease;
+      }
+      .footer-social a:hover {
+        border-color: var(--brass);
+        color: var(--brass-soft);
+      }
+      .footer-note {
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(16px);
+        transition: opacity 0.7s ease, transform 0.7s ease;
+      }
+      .reveal.in {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .trial-banner {
+        background: #f4e3bd;
+        color: #6b4a16;
+        border-bottom: 1px solid #e3c079;
+        text-align: center;
+        padding: 10px 16px;
+        font-size: 0.86rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="trial-banner">Este site modelo expira em 7 dias</div>
+
+    <header class="site">
+      <nav class="wrap">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true" style="background:url('https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4Y2bPu-OxDk9TWaC8vFp1D6isx-OVksSMlCNSfud2oK5fE_7QvARf13Z6iygN2jHU0j6mnV2pUFsRTp13KnLKMKBe8NNnoMqf21sNEo4e7xdIBocS3qTut7SNhuQiXg6XB9W6thg=w1600') center/cover no-repeat"></span>
+          <span>Lottus Barbearia Clube<small>BARBEARIA</small></span>
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a href="#sobre">Sobre</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#processo">Como funciona</a>
+          <a href="#faq">Dúvidas</a>
+          <a href="#contato">Contato</a>
+        </div>
+        <div class="nav-cta">
+          <a href="https://wa.me/5562998067721" class="btn btn-outline btn-sm">Agendar</a>
+          <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-bg"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4Y2bPu-OxDk9TWaC8vFp1D6isx-OVksSMlCNSfud2oK5fE_7QvARf13Z6iygN2jHU0j6mnV2pUFsRTp13KnLKMKBe8NNnoMqf21sNEo4e7xdIBocS3qTut7SNhuQiXg6XB9W6thg=w1600" alt="Fachada da Lottus Barbearia Clube"></div>
+        <div class="hero-fade"></div>
+        <div class="wrap">
+          <div class="hero-copy">
+            <p class="hero-eyebrow" data-seq style="--i:0">Barbearia</p>
+            <h1 data-seq style="--i:1">Estilo e precisão<br>em <em>Goiânia</em>.</h1>
+            <p class="lead" data-seq style="--i:2">Na Lottus Barbearia Clube, unimos o clássico ao moderno para elevar o seu visual com excelência e conforto no Jardim América.</p>
+            <div class="hero-actions" data-seq style="--i:3">
+              <a href="https://wa.me/5562998067721" class="btn btn-primary">Agendar pelo WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="sobre">
+        <div class="wrap about-grid">
+          <div class="about-photo reveal"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wj_SPnt5Bu1x63u0kFM3mhqJaU7H8uN9gip-ABpmuyqXdBrtqQPu1Y2fO3V4tO57LCLECPHL06caI8gJDCXsvNKXqnTQw-joLIkVsQuBzjBcy1BCTo6WXT-gOdP_Cg3F51UcSYtYA=w1600" alt="Ambientação interna da Lottus Barbearia Clube" loading="lazy"></div>
+          <div class="about-copy reveal">
+            <h2>Sobre a Lottus</h2>
+            <p>Localizada no Jardim América, a Lottus Barbearia Clube é o refúgio para o homem que não abre mão da qualidade. Nosso foco é oferecer um atendimento de alto nível, com técnicas apuradas e um ambiente pensado para o seu bem-estar.</p>
+            <p>Seja para um corte clássico ou um ajuste preciso na barba, nossa equipe está pronta para entregar resultados excepcionais.</p>
+            <div class="value-row">
+              <div><strong>Excelência</strong><span>Atendimento detalhista</span></div>
+              <div><strong>Conforto</strong><span>Ambiente especializado</span></div>
+              <div><strong>Técnica</strong><span>Profissionais qualificados</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="galeria">
+        <div class="wrap">
+          <div class="section-head reveal"><h2>Galeria</h2></div>
+          <div class="gallery-grid reveal">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4vHRo-iQlk2SwSNriHfpzIHL02EyKZYhKbjPjFz-Pq6BHWeMi_9G1uPqUJyyVKo5OE9W-1WMp8CC6jhSkRtMYSLZcQbAI843XoLQISN0g09r2cvhJIp4nmGLzYd0qog1fN1W2ehg=w1600" alt="Lottus Barbearia Clube — foto 3" loading="lazy">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5SqGvx_BLPkc47c5zZ8YsNHagsKrt2EpMsUKMAq5WB5GnKhB1xQ0Xx6x4996hcByOp9EK7jb9hGlcCdCTYr9ezkATzk44q1XATyx-lQXbRhzJqF8dlidvHwN339LwTfTaYZxMW1I615yT9=w1600" alt="Lottus Barbearia Clube — foto 4" loading="lazy">
+          </div>
+        </div>
+      </section>
+
+      <section id="servicos">
+        <div class="wrap">
+          <div class="section-head reveal"><h2>Nossos Serviços</h2></div>
+          <div class="services-grid reveal">
+            <div class="service-card"><h3>Corte clássico</h3><p>Design de corte tradicional com acabamento impecável.</p><div class="service-price"><span>Consulte</span></div></div>
+            <div class="service-card"><h3>Barba completa</h3><p>Ritual de toalha quente e navalha para o desenho perfeito.</p><div class="service-price"><span>Consulte</span></div></div>
+            <div class="service-card"><h3>Corte + barba</h3><p>O combo completo para renovar o seu estilo.</p><div class="service-price"><span>Consulte</span></div></div>
+            <div class="service-card"><h3>Sobrancelha</h3><p>Alinhamento estético com naturalidade.</p><div class="service-price"><span>Consulte</span></div></div>
+            <div class="service-card"><h3>Tratamento capilar</h3><p>Cuidado especializado para a saúde dos seus fios.</p><div class="service-price"><span>Consulte</span></div></div>
+            <div class="service-card"><h3>Coloração</h3><p>Técnicas profissionais para cobrir ou mudar a cor.</p><div class="service-price"><span>Consulte</span></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="wrap">
+          <div class="section-head reveal"><h2>Dúvidas Frequentes</h2></div>
+          <div class="faq-list reveal">
+            <details class="faq-item"><summary>Como agendar meu horário?<svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></summary><div class="faq-answer">Consulte pelo WhatsApp para verificar nossa disponibilidade.</div></details>
+            <details class="faq-item"><summary>Quais os valores dos serviços?<svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></summary><div class="faq-answer">Consulte pelo WhatsApp.</div></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contato">
+        <div class="contact-map-layer"><iframe src="https://maps.google.com/maps?q=C-%20236%20-%20Q.539%20L.%205/6%20-%20Jardim%20Am%C3%A9rica%2C%20Goi%C3%A2nia%20-%20GO%2C%2074290-130&amp;hl=pt-BR&amp;z=15&amp;output=embed" title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+        <div class="wrap contact-grid">
+          <div class="contact-info reveal">
+            <h2>Contato</h2>
+            <div class="info-list">
+              <div class="info-item"><strong>Endereço</strong><span>C- 236 - Q.539 L. 5/6 - Jardim América, Goiânia - GO, 74290-130</span></div>
+              <div class="info-item"><strong>WhatsApp</strong><span>(62) 99806-7721</span></div>
+            </div>
+            <a href="https://wa.me/5562998067721" class="btn btn-primary">Agendar pelo WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <p class="footer-note">© 2026 Lottus Barbearia Clube. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script>
+      const menuBtn = document.getElementById("menuBtn");
+      const navLinks = document.getElementById("navLinks");
+      menuBtn.addEventListener("click", () => navLinks.classList.toggle("open"));
+      const revealEls = document.querySelectorAll(".reveal");
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add("in"); });
+      }, { threshold: 0.1 });
+      revealEls.forEach(el => io.observe(el));
+    </script>
+  </body>
+</html>

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="webpro-modelo" content="b" />
+<title>Poliana Espíndola – Nutricionista em Porto Alegre</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><circle cx=%2216%22 cy=%2216%22 r=%2213%22 fill=%22none%22 stroke=%22%231E4E79%22 stroke-width=%223%22/><circle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23D2492F%22/></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Karla:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #faf6ec;
+    --panel: #ffffff;
+    --ink: #1b2530;
+    --ink-2: #4b5561;
+    --muted: #7c8590;
+    --azul: #1e4e79;
+    --azul-2: #173f63;
+    --azul-soft: #e4ecf4;
+    --gold: #d2492f;
+    --gold-soft: #f7ddd5;
+    --line: rgba(27, 37, 48, 0.1);
+    --line-2: rgba(27, 37, 48, 0.18);
+    --serif: "Newsreader", Georgia, serif;
+    --sans: "Karla", "Segoe UI", sans-serif;
+    --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.65; font-size: 17px; }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  img[src=""] { display: none; }
+  .wrap { width: min(1140px, 100% - 48px); margin: 0 auto; }
+
+  .trial-banner { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 8px 16px;
+    background: var(--azul); color: #e4ecf4; font-size: 13px; }
+  .trial-banner svg { width: 16px; height: 16px; flex: none; }
+
+  header { border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; gap: 40px; height: 76px; }
+  .logo { display: flex; align-items: center; gap: 10px; font-family: var(--serif); font-size: 24px; font-weight: 500; }
+  .ponto { width: 10px; height: 10px; border-radius: 50%; background: var(--gold); flex: none; }
+  nav.links { display: flex; gap: 28px; margin-left: auto; font-size: 15px; color: var(--ink-2); }
+  nav.links a:hover { color: var(--azul); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 24px; border-radius: 12px;
+    background: var(--azul); color: #fff; font-weight: 600; font-size: 16px;
+    transition: background-color 0.2s var(--ease), transform 0.2s var(--ease); }
+  .btn:hover { background: var(--azul-2); }
+  .btn:active { transform: scale(0.98); }
+  .btn svg { width: 18px; height: 18px; }
+  .link { display: inline-flex; align-items: center; height: 48px; color: var(--azul); font-weight: 600; }
+  .link:hover { text-decoration: underline; text-underline-offset: 4px; }
+  header .btn { height: 40px; padding: 0 16px; font-size: 15px; }
+  .menu-btn { display: none; margin-left: auto; width: 40px; height: 40px; border: 1px solid var(--line-2); border-radius: 12px;
+    background: none; cursor: pointer; align-items: center; justify-content: center; flex-direction: column; gap: 5px; }
+  .menu-btn span { width: 16px; height: 1.5px; background: var(--ink); }
+  :focus-visible { outline: 2px solid var(--azul); outline-offset: 3px; }
+
+  .hero { padding: 80px 0 104px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 64px; align-items: center; }
+  .etiqueta { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--azul); }
+  .etiqueta .ponto { width: 8px; height: 8px; }
+  h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(46px, 6vw, 80px); line-height: 1.02; letter-spacing: -0.02em; margin: 20px 0 28px; }
+  .hero p.lede { font-size: 19px; color: var(--ink-2); max-width: 36ch; }
+  .acoes { display: flex; gap: 24px; align-items: center; margin-top: 40px; flex-wrap: wrap; }
+  .prato { position: relative; aspect-ratio: 1; border-radius: 50%; padding: 18px; background: var(--panel);
+    box-shadow: 0 0 0 1px var(--line), 0 30px 60px -30px rgba(27, 37, 48, 0.35); }
+  .prato::after { content: ""; position: absolute; inset: 8px; border-radius: 50%; border: 1px solid var(--azul-soft); pointer-events: none; }
+  .prato .foto { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; background: var(--azul-soft); }
+  .prato img { width: 100%; height: 100%; object-fit: cover; }
+  .registro { margin-top: 24px; font-size: 14px; color: var(--muted); }
+
+  .numeros { background: var(--azul); color: #fff; }
+  .numeros .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; padding: 40px 0; }
+  .numeros strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 44px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .numeros span { color: #c4d3e3; font-size: 15px; }
+
+  section.bloco { padding: 104px 0; }
+  h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(36px, 4.2vw, 56px); line-height: 1.06; letter-spacing: -0.015em; }
+  .cab { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: end; margin-bottom: 56px; }
+  .cab p { color: var(--ink-2); }
+
+  .servicos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .servico { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 28px; display: grid;
+    grid-template-columns: 44px 1fr; gap: 16px; }
+  .servico .ic { width: 44px; height: 44px; border-radius: 50%; background: var(--azul-soft); color: var(--azul); display: grid; place-items: center; }
+  .servico .ic svg { width: 20px; height: 20px; }
+  .servico h3 { font-size: 19px; font-weight: 600; margin-bottom: 4px; }
+  .servico p { color: var(--ink-2); font-size: 16px; }
+
+  .sobre { background: var(--panel); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .sobre .wrap { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 80px; align-items: center; }
+  .sobre-foto { aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: var(--azul-soft); }
+  .sobre-foto img { width: 100%; height: 100%; object-fit: cover; }
+  .sobre p { color: var(--ink-2); margin-top: 20px; max-width: 54ch; }
+  .etapas { list-style: none; margin-top: 40px; display: grid; gap: 0; counter-reset: e; }
+  .etapas li { counter-increment: e; display: grid; grid-template-columns: 40px 1fr; gap: 12px; padding: 16px 0; border-top: 1px solid var(--line); }
+  .etapas li::before { content: counter(e, decimal-leading-zero); font-family: var(--serif); font-size: 20px; color: var(--gold); }
+  .etapas b { display: block; font-weight: 600; }
+  .etapas span { color: var(--ink-2); font-size: 16px; }
+
+  .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .gallery-grid > img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%;
+    box-shadow: 0 0 0 8px var(--panel), 0 0 0 9px var(--line); }
+
+  .faq .wrap { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; }
+  .faq-item { border-bottom: 1px solid var(--line-2); }
+  .faq-item:first-child { border-top: 1px solid var(--line-2); }
+  .faq-item summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    padding: 22px 0; font-size: 18px; font-weight: 600; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-chevron { width: 18px; height: 18px; color: var(--azul); flex: none; transition: transform 0.2s var(--ease); }
+  .faq-item[open] .faq-chevron { transform: rotate(180deg); }
+  .faq-answer { padding-bottom: 22px; color: var(--ink-2); }
+
+  .contact { padding: 0 0 104px; }
+  .contato-caixa { background: var(--azul-soft); border-radius: 24px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px;
+    padding: 56px; align-items: center; }
+  .contact-list { list-style: none; margin: 32px 0 36px; display: grid; gap: 14px; }
+  .contact-list li { display: flex; gap: 12px; color: var(--ink-2); }
+  .contact-list svg { width: 18px; height: 18px; margin-top: 4px; color: var(--azul); flex: none; }
+  .contact-map-layer { position: relative; aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: #d3dfeb;
+    box-shadow: 0 0 0 10px var(--panel); }
+  .contact-map-layer iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .contact-fade { position: absolute; inset: 0; pointer-events: none; }
+
+  footer { padding: 32px 0; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+  @media (max-width: 900px) {
+    body { font-size: 16px; }
+    .wrap { width: min(1140px, 100% - 40px); }
+    nav.links, header .btn { display: none; }
+    .menu-btn { display: flex; }
+    header { position: relative; }
+    nav.links.aberto { display: flex; position: absolute; top: 76px; left: 0; right: 0; z-index: 20; flex-direction: column; gap: 0;
+      background: var(--bg); border-bottom: 1px solid var(--line); padding: 8px 20px 16px; }
+    nav.links.aberto a { padding: 12px 0; border-bottom: 1px solid var(--line); }
+    .hero { padding: 40px 0 72px; }
+    .hero .wrap, .sobre .wrap, .faq .wrap, .cab, .contato-caixa { grid-template-columns: 1fr; gap: 40px; }
+    .prato { width: min(340px, 100%); margin: 0 auto; }
+    .sobre-foto { width: min(320px, 100%); margin: 0 auto; }
+    section.bloco { padding: 80px 0; }
+    .servicos { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; gap: 20px; }
+    .contato-caixa { padding: 32px 24px; }
+    .contact-map-layer { width: min(300px, 100%); margin: 0 auto; }
+  }
+</style>
+</head>
+<body>
+<div class="trial-banner" id="trialBanner">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
+  <span id="trialBannerText">Este site modelo expira em 7 dias</span>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio"><span class="ponto" aria-hidden="true"></span>Poliana Espíndola</a>
+    <nav class="links" id="menu">
+      <a href="#servicos">Atendimentos</a>
+      <a href="#sobre">Como funciona</a>
+      <a href="#galeria">Fotos</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn" href="https://wa.me/5551994244624">Agendar</a>
+    <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="etiqueta"><span class="ponto" aria-hidden="true"></span>Nutricionista</span>
+      <h1>Nutrição personalizada para o seu dia a dia</h1>
+      <p class="lede">Atendimento individualizado com Poliana Espíndola no Moinhos de Vento, em Porto Alegre, focado em planos alimentares sustentáveis e adequados à sua realidade.</p>
+      <div class="acoes">
+        <a class="btn" href="https://wa.me/5551994244624">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.2 7.6L3 21l1.9-5.7A8.4 8.4 0 1 1 21 11.5z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a class="link" href="#sobre">Como funciona a consulta</a>
+      </div>
+    </div>
+    <div class="prato"><div class="foto"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wgw5bMvqXohQ6Q56yA3xC5oJWWQJTqmIBi7Eln-yYzdrXD9M0mtw4No9dhfW1wbm0KKzMBbsuHzMIlBXLyrMQncw1pi4D2GX7CokGhqVYLc6VPpeq53--je4xEjnNvgbnn2Ihp0=w1600" alt="Poliana Espíndola sorrindo em atendimento no consultório" fetchpriority="high" /></div></div>
+  </div>
+</section>
+
+<section class="bloco" id="servicos">
+  <div class="wrap">
+    <div class="cab">
+      <h2>Serviços nutricionais especializados</h2>
+      <p>Cada plano é elaborado para a sua rotina real, considerando seus hábitos, preferências e necessidades de saúde.</p>
+    </div>
+    <div class="servicos">
+      <div class="servico"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span>
+        <div><h3>Consulta inicial</h3><p>Anamnese aprofundada para entender sua saúde, histórico clínico e objetivos nutricionais.</p></div></div>
+      <div class="servico"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+        <div><h3>Plano alimentar</h3><p>Elaboração de cardápio individualizado e flexível para a sua rotina diária.</p></div></div>
+      <div class="servico"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></span>
+        <div><h3>Acompanhamento mensal</h3><p>Monitoramento contínuo da sua evolução com ajustes periódicos no planejamento.</p></div></div>
+      <div class="servico"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+        <div><h3>Bioimpedância</h3><p>Avaliação detalhada da composição corporal, massa muscular e percentual de gordura.</p></div></div>
+      <div class="servico"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v6a6 6 0 0 0 12 0V4"/><path d="M12 16v4M8 20h8"/></svg></span>
+        <div><h3>Suplementação</h3><p>Indicação técnica e individualizada de suplementos quando necessários para sua saúde.</p></div></div>
+      <div class="servico"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+        <div><h3>Reeducação alimentar</h3><p>Construção de hábitos equilibrados e duradouros sem métodos restritivos.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco sobre" id="sobre">
+  <div class="wrap">
+    <div class="sobre-foto"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5W358h5gDXgTAZfbq7Zj_CxUGGPjtRPQnvqIO8u5MeAjYH2YqxP2uhb80d4B2H1Hm1IFS9-qy_mE-Tce7zTyQJX-7TkqV-77c4s_BkLlvXge7W7mbSm5PqlL8h1pFTp3rHGYjI=w1600" alt="Nutricionista Poliana Espíndola em sua mesa de atendimento" loading="lazy" /></div>
+    <div>
+      <span class="etiqueta"><span class="ponto" aria-hidden="true"></span>Como funciona</span>
+      <h2 style="margin-top: 16px">Atendimento focado em você</h2>
+      <p>Poliana Espíndola atende em Porto Alegre com foco na escuta ativa e no planejamento consciente, orientando escolhas alimentares possíveis e alinhadas ao seu estilo de vida.</p>
+      <ol class="etapas">
+        <li><div><b>Consulta inicial</b><span>Avaliação de hábitos, exames e metas pessoais</span></div></li>
+        <li><div><b>Plano alimentar sob medida</b><span>Cardápio equilibrado e adaptado ao seu dia</span></div></li>
+        <li><div><b>Acompanhamento contínuo</b><span>Ajustes constantes para manter sua evolução</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="bloco gallery-section">
+  <div class="wrap">
+    <div class="cab"><h2>Consultório e espaço</h2></div>
+    <div class="gallery-grid"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6ZNPCOyOjP78XUHM98i_iIPBYk5Jzs-QUQATQmMUWwocZFXJmaKJ02t19pIo_wJANef60D3nga5MdPbeupyhiKdZBWBkPUlrAoxWrkJctRsr0eWUOGmymVuSoBMXmPvXgcuL5W=w1600" alt="Poliana Espíndola — foto 3" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WiuxpZq57I1eNy5gCqowPO63e33P-Xapn_-iL5d_G8fVJQmzEkeZHJ48jUNHQTuKpqEedzQovW5UZVADXFpw3moTXKbcN3hTy9YBzVbuDZoVnBCVLTDNEMsF_XoZulfr68u4bXvgA=w1600" alt="Poliana Espíndola — foto 4" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="bloco faq" id="faq" style="padding-top: 0">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <div>
+      <details class="faq-item">
+        <summary>Como funciona a consulta inicial com Poliana Espíndola?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="faq-answer"><p>A consulta inicial envolve uma avaliação completa da sua rotina alimentar, histórico clínico e objetivos para a elaboração de um plano sob medida.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Como agendar um horário para atendimento?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="faq-answer"><p>Para verificar datas e horários de atendimento, consulte pelo WhatsApp.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Quais são os valores dos serviços e as formas de pagamento?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="faq-answer"><p>Para informações sobre valores e formas de pagamento, consulte pelo WhatsApp.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>O atendimento é presencial ou online?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="faq-answer"><p>Para saber sobre as modalidades de atendimento disponíveis, consulte pelo WhatsApp.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <div class="wrap">
+    <div class="contato-caixa">
+      <div>
+        <h2>Agende seu atendimento</h2>
+        <ul class="contact-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg>(51) 99424-4624</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>Rua Dona Laura, 333 - Sl 603 - Moinhos de Vento, Porto Alegre - RS, 90430-091</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span>Horários: <span data-horario>consulte pelo WhatsApp</span></span></li>
+        </ul>
+        <a class="btn" href="https://wa.me/5551994244624">Chamar no WhatsApp</a>
+      </div>
+      <div class="contact-map-layer" aria-hidden="true">
+        <iframe src="https://maps.google.com/maps?q=Rua%20Dona%20Laura%2C%20333%20-%20Sl%20603%20-%20Moinhos%20de%20Vento%2C%20Porto%20Alegre%20-%20RS%2C%2090430-091&amp;hl=pt-BR&amp;z=15&amp;output=embed" title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <div class="contact-fade"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Poliana Espíndola</span>
+    <span>Nutricionista</span>
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.querySelector(".menu-btn");
+  const menu = document.getElementById("menu");
+  menuBtn.addEventListener("click", () => {
+    menuBtn.setAttribute("aria-expanded", menu.classList.toggle("aberto"));
+  });
+  menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => {
+    menu.classList.remove("aberto");
+    menuBtn.setAttribute("aria-expanded", "false");
+  }));
+</script>
+</body>
+</html>
