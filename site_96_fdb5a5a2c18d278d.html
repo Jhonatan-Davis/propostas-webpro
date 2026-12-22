@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="webpro-modelo" content="b" />
+<title>Salão de Beleza The City – Salão de beleza</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><path d=%22M6 30V14a10 10 0 0 1 20 0v16z%22 fill=%22%23B4552D%22/></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #f4ede4;
+    --panel: #fbf7f2;
+    --ink: #2b211c;
+    --ink-2: #5e5048;
+    --muted: #8c7d72;
+    --deep: #3a2a22;
+    --gold: #b4552d;
+    --gold-soft: #ecd5c6;
+    --line: rgba(43, 33, 28, 0.1);
+    --line-2: rgba(43, 33, 28, 0.2);
+    --serif: "Instrument Serif", Georgia, serif;
+    --sans: "Figtree", "Segoe UI", sans-serif;
+    --arco: 999px 999px 16px 16px;
+    --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.65; font-size: 17px; }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  img[src=""] { display: none; }
+  .wrap { width: min(1200px, 100% - 48px); margin: 0 auto; }
+
+  .trial-banner { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 8px 16px;
+    background: var(--deep); color: #efe3d8; font-size: 13px; }
+  .trial-banner svg { width: 16px; height: 16px; flex: none; }
+
+  header .wrap { display: flex; align-items: center; gap: 40px; height: 88px; }
+  .logo { font-family: var(--serif); font-size: 30px; line-height: 1; }
+  nav.links { display: flex; gap: 32px; margin-left: auto; font-size: 15px; color: var(--ink-2); }
+  nav.links a:hover { color: var(--gold); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; padding: 0 28px;
+    border-radius: 24px; background: var(--gold); color: #fff; font-weight: 500; font-size: 16px;
+    transition: background-color 0.2s var(--ease), transform 0.2s var(--ease); }
+  .btn:hover { background: #9c4724; }
+  .btn:active { transform: scale(0.98); }
+  .btn-linha { display: inline-flex; align-items: center; height: 48px; padding: 0 28px; border-radius: 24px;
+    border: 1px solid var(--line-2); font-weight: 500; transition: background-color 0.2s var(--ease); }
+  .btn-linha:hover { background: var(--panel); }
+  header .btn { height: 40px; padding: 0 20px; font-size: 15px; }
+  .menu-btn { display: none; margin-left: auto; width: 40px; height: 40px; border: 1px solid var(--line-2); border-radius: 20px;
+    background: none; cursor: pointer; align-items: center; justify-content: center; flex-direction: column; gap: 5px; }
+  .menu-btn span { width: 16px; height: 1.5px; background: var(--ink); }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+  .hero { padding: 40px 0 112px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 72px; align-items: end; }
+  .sobrelinha { font-size: 14px; color: var(--gold); font-weight: 500; }
+  h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(56px, 7.6vw, 112px); line-height: 0.95; letter-spacing: -0.02em; margin: 24px 0 32px; }
+  .hero p.lede { font-size: 19px; color: var(--ink-2); max-width: 34ch; }
+  .acoes { display: flex; gap: 12px; margin-top: 40px; flex-wrap: wrap; }
+  .hero-arco { aspect-ratio: 3 / 4; border-radius: var(--arco); overflow: hidden; background: var(--gold-soft); }
+  .hero-arco img { width: 100%; height: 100%; object-fit: cover; }
+
+  .numeros { display: flex; gap: 64px; flex-wrap: wrap; margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line-2); }
+  .numeros strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 44px; line-height: 1; font-variant-numeric: tabular-nums; }
+  .numeros span { font-size: 14px; color: var(--muted); }
+
+  section.bloco { padding: 112px 0; }
+  h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(40px, 4.8vw, 64px); line-height: 1.02; letter-spacing: -0.01em; }
+  .cab { max-width: 640px; margin-bottom: 56px; }
+  .cab p { color: var(--ink-2); margin-top: 16px; }
+
+  .servicos { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line-2); }
+  .servico { padding: 32px 32px 8px 0; }
+  .servico + .servico { padding-left: 32px; border-left: 1px solid var(--line-2); }
+  .servico .n { font-family: var(--serif); font-size: 28px; color: var(--gold); line-height: 1; }
+  .servico h3 { font-size: 22px; font-weight: 600; margin: 24px 0 8px; }
+  .servico p { color: var(--ink-2); }
+  .servico ul { list-style: none; margin-top: 20px; }
+  .servico li { padding: 10px 0; border-top: 1px solid var(--line); font-size: 15px; }
+
+  .sobre { background: var(--panel); }
+  .sobre .wrap { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 88px; align-items: center; }
+  .sobre-arco { aspect-ratio: 4 / 5; border-radius: var(--arco); overflow: hidden; background: var(--gold-soft); }
+  .sobre-arco img { width: 100%; height: 100%; object-fit: cover; }
+  .sobre p { color: var(--ink-2); margin-top: 20px; max-width: 54ch; }
+  .passos { list-style: none; margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .passos li { border-top: 1px solid var(--line-2); padding-top: 16px; font-size: 15px; color: var(--ink-2); }
+  .passos b { display: block; color: var(--ink); font-weight: 600; margin-bottom: 4px; }
+
+  .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .gallery-grid > img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--arco); }
+
+  .faq .wrap { max-width: 800px; }
+  .faq-item { border-bottom: 1px solid var(--line-2); }
+  .faq-item:first-child { border-top: 1px solid var(--line-2); }
+  .faq-item summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    padding: 24px 0; font-size: 19px; font-weight: 500; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-chevron { width: 18px; height: 18px; color: var(--gold); flex: none; transition: transform 0.2s var(--ease); }
+  .faq-item[open] .faq-chevron { transform: rotate(45deg); }
+  .faq-answer { padding-bottom: 24px; color: var(--ink-2); }
+
+  .contact { background: var(--deep); color: #f4ebe2; }
+  .contact .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+  .contact h2 { color: #fff; }
+  .contact p.sub { color: #cdbcae; margin-top: 16px; }
+  .contact-list { list-style: none; margin: 40px 0; display: grid; gap: 16px; }
+  .contact-list li { display: flex; gap: 12px; color: #e6d8cb; }
+  .contact-list svg { width: 18px; height: 18px; margin-top: 4px; color: #e3a17f; flex: none; }
+  .contact-map-layer { position: relative; aspect-ratio: 1; border-radius: var(--arco); overflow: hidden; background: #4a382e; }
+  .contact-map-layer iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: sepia(0.25); }
+  .contact-fade { position: absolute; inset: 0; pointer-events: none; }
+
+  footer { background: var(--deep); color: #a8968a; font-size: 14px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; padding: 28px 0; flex-wrap: wrap; }
+  footer .logo { font-size: 22px; color: #f4ebe2; }
+
+  @media (max-width: 900px) {
+    body { font-size: 16px; }
+    .wrap { width: min(1200px, 100% - 40px); }
+    nav.links, header .btn { display: none; }
+    .menu-btn { display: flex; }
+    header { position: relative; }
+    nav.links.aberto { display: flex; position: absolute; top: 88px; left: 0; right: 0; z-index: 20; flex-direction: column; gap: 0;
+      background: var(--bg); border-bottom: 1px solid var(--line); padding: 8px 20px 16px; }
+    nav.links.aberto a { padding: 12px 0; border-bottom: 1px solid var(--line); }
+    .hero { padding: 16px 0 80px; }
+    .hero .wrap, .sobre .wrap, .contact .wrap { grid-template-columns: 1fr; gap: 48px; }
+    .hero-arco { aspect-ratio: 4 / 4.6; }
+    section.bloco { padding: 80px 0; }
+    .servicos { grid-template-columns: 1fr; }
+    .servico, .servico + .servico { padding: 28px 0 8px; border-left: 0; border-bottom: 1px solid var(--line-2); }
+    .passos { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+    .numeros { gap: 40px; }
+  }
+</style>
+</head>
+<body>
+<div class="trial-banner" id="trialBanner">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
+  <span id="trialBannerText">Este site modelo expira em 7 dias</span>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio">Salão de Beleza The City</a>
+    <nav class="links" id="menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">O salão</a>
+      <a href="#galeria">Trabalhos</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn" href="https://wa.me/5511948485070">Agendar</a>
+    <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="sobrelinha">Salão de beleza</span>
+      <h1>Beleza e cuidado em Pinheiros</h1>
+      <p class="lede">No Salão de Beleza The City, oferecemos um espaço dedicado à sua autoestima na R. Dr. Virgílio de Carvalho Pinto, 263. Venha renovar seu visual com nossos especialistas em um atendimento personalizado.</p>
+      <div class="acoes">
+        <a class="btn" href="https://wa.me/5511948485070">Agendar pelo WhatsApp</a>
+        <a class="btn-linha" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+    <div class="hero-arco"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WhSpY5TlwY02x2TA55zOZdBStD1VVHbWhSIIqFX9Jl3KwL1awzV5aQZLf_tvHSqBeZeHVvCbuKnsQdUhAayykdSrcj_5JKJQkDytHCDlwisdF10xkyfJSI7jZccKl_xB5tNkc-uiG4urudg=w1600" alt="Fachada do Salão de Beleza The City em Pinheiros" fetchpriority="high" /></div>
+  </div>
+</section>
+
+<section class="bloco" id="servicos" style="padding-top: 0">
+  <div class="wrap">
+    <div class="cab">
+      <h2>Nossos serviços</h2>
+      <p>Transformações que valorizam o seu estilo. Consulte valores e disponibilidade pelo WhatsApp (11) 94848-5070.</p>
+    </div>
+    <div class="servicos">
+      <div class="servico"><span class="n">i.</span><h3>Cabelo</h3><p>Cuidado especializado para transformar seus fios com saúde e estilo.</p>
+        <ul><li>Corte feminino</li><li>Escova/modelagem</li><li>Tratamentos</li></ul></div>
+      <div class="servico"><span class="n">ii.</span><h3>Cor</h3><p>Técnicas avançadas de coloração para destacar a sua personalidade.</p>
+        <ul><li>Coloração</li><li>Mechas/luzes</li></ul></div>
+      <div class="servico"><span class="n">iii.</span><h3>Unhas</h3><p>Dedicação total às suas mãos e pés para um acabamento impecável.</p>
+        <ul><li>Manicure/pedicure</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco sobre" id="sobre">
+  <div class="wrap">
+    <div class="sobre-arco"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5yAl0_oErzu6pTXSXZRdmmx32nZNPv9Gt6khmvU1JoPN0JsMYHovOF18jzQ1xirlaqnEEIHqwmTnuZfS4lZ3_Arffcfow6620JKffv7JbP1JBmVUrkJS79RQm1iFO36fbnc_ctaNIycmo=w1600" alt="Ambientação interna do Salão de Beleza The City" loading="lazy" /></div>
+    <div>
+      <span class="sobrelinha">O salão</span>
+      <h2>Sua melhor versão começa aqui</h2>
+      <p>Estamos localizados na R. Dr. Virgílio de Carvalho Pinto, 263, em Pinheiros, São Paulo. O Salão de Beleza The City foi planejado para proporcionar um momento de autocuidado exclusivo para você.</p>
+      <ol class="passos">
+        <li><b>Agendamento</b>Entre em contato via WhatsApp</li>
+        <li><b>Avaliação</b>Analisamos o que você deseja</li>
+        <li><b>Execução</b>Cuidado profissional em cada detalhe</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="bloco gallery-section" style="display:none">
+  <div class="wrap">
+    <div class="cab"><h2>Trabalhos recentes</h2></div>
+    <div class="gallery-grid"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WhSpY5TlwY02x2TA55zOZdBStD1VVHbWhSIIqFX9Jl3KwL1awzV5aQZLf_tvHSqBeZeHVvCbuKnsQdUhAayykdSrcj_5JKJQkDytHCDlwisdF10xkyfJSI7jZccKl_xB5tNkc-uiG4urudg=w1600" alt="Salão de Beleza The City — foto 1" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5yAl0_oErzu6pTXSXZRdmmx32nZNPv9Gt6khmvU1JoPN0JsMYHovOF18jzQ1xirlaqnEEIHqwmTnuZfS4lZ3_Arffcfow6620JKffv7JbP1JBmVUrkJS79RQm1iFO36fbnc_ctaNIycmo=w1600" alt="Salão de Beleza The City — foto 2" loading="lazy"></div>
+  </div>
+</section>
+
+
+
+<section class="bloco faq" id="faq" style="padding-top: 0">
+  <div class="wrap">
+    <div class="cab"><h2>Dúvidas frequentes</h2></div>
+    <details class="faq-item">
+      <summary>Como posso agendar um horário?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+      <div class="faq-answer"><p>O agendamento no Salão de Beleza The City é realizado exclusivamente através do WhatsApp (11) 94848-5070.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Qual o valor dos serviços?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+      <div class="faq-answer"><p>Para consultar valores de cortes, mechas ou outros tratamentos, entre em contato pelo nosso WhatsApp.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Quais os horários de funcionamento?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+      <div class="faq-answer"><p>Consulte a nossa disponibilidade de horários diretamente pelo WhatsApp.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Quais as formas de pagamento aceitas?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+      <div class="faq-answer"><p>Para informações sobre formas de pagamento, consulte pelo WhatsApp.</p></div>
+    </details>
+  </div>
+</section>
+
+<section class="bloco contact" id="contato">
+  <div class="wrap">
+    <div>
+      <span class="sobrelinha" style="color: #e3a17f">Contato</span>
+      <h2>Agende seu horário</h2>
+      <p class="sub">Estamos prontos para atender você em Pinheiros.</p>
+      <ul class="contact-list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg>(11) 94848-5070</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>R. Dr. Virgílio de Carvalho Pinto, 263 - Pinheiros, São Paulo - SP, 05415-030</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span>Horários: <span data-horario>consulte pelo WhatsApp</span></span></li>
+      </ul>
+      <a class="btn" href="https://wa.me/5511948485070">Agendar pelo WhatsApp</a>
+    </div>
+    <div class="contact-map-layer" aria-hidden="true">
+      <iframe src="https://maps.google.com/maps?q=R.%20Dr.%20Virg%C3%ADlio%20de%20Carvalho%20Pinto%2C%20263%20-%20Pinheiros%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005415-030&amp;hl=pt-BR&amp;z=15&amp;output=embed" title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <div class="contact-fade"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="logo">Salão de Beleza The City</span>
+    <span>&copy; 2026 Salão de Beleza The City · Salão de beleza</span>
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.querySelector(".menu-btn");
+  const menu = document.getElementById("menu");
+  menuBtn.addEventListener("click", () => {
+    menuBtn.setAttribute("aria-expanded", menu.classList.toggle("aberto"));
+  });
+  menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => {
+    menu.classList.remove("aberto");
+    menuBtn.setAttribute("aria-expanded", "false");
+  }));
+</script>
+</body>
+</html>

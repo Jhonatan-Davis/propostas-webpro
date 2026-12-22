@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head><meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LS Trainer Personal Studio — Personal Trainer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --bg-page: #121212;
+        --bg-soft: #1e1e1e;
+        --bg-deep: #000000;
+        --bg-deep-2: #111111;
+        --ink: #f5f5f5;
+        --ink-soft: #b0b0b0;
+        --on-deep: #ffffff;
+        --on-deep-soft: #cccccc;
+        --gold: #cc8005;
+        --line: #333333;
+        --line-deep: #222222;
+        --font-main: "Instrument Sans", system-ui, sans-serif;
+        --font-display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+        --container-width: 1200px;
+        --header-h: 72px;
+        --chrome-h: 112px;
+      }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body { font-family: var(--font-main); background-color: var(--bg-page); color: var(--ink); line-height: 1.6; overflow-x: hidden; }
+      .wrap { max-width: var(--container-width); margin: 0 auto; padding: 0 5%; }
+      h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.05; font-weight: 800; color: var(--on-deep); }
+      p { color: var(--ink-soft); }
+      a { text-decoration: none; color: inherit; }
+      img { max-width: 100%; height: auto; display: block; object-fit: cover; }
+      .btn { display: inline-block; background-color: var(--gold); color: var(--on-deep); padding: 1.2rem 2.5rem; border-radius: 4px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease; cursor: pointer; border: none; }
+      .btn:hover { background-color: #e64a19; transform: translateY(-2px); box-shadow: 0 10px 20px rgba(204, 128, 5, 0.2); }
+      .trial-banner { background-color: var(--gold); color: var(--on-deep); text-align: center; padding: 10px 16px; font-size: 0.85rem; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 8px; }
+      .contact-list { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem 2.5rem; margin: 0 auto 2.5rem auto; max-width: 700px; }
+      .contact-list li { display: flex; align-items: center; gap: 0.6rem; color: var(--ink-soft); font-size: 1rem; }
+      .contact-list svg { width: 18px; height: 18px; color: var(--gold); flex: none; }
+      .section-header { text-align: center; max-width: 700px; margin: 0 auto 4rem auto; }
+      .section-header h2 { font-size: clamp(2.6rem, 5vw, 3.6rem); margin-bottom: 1rem; }
+      .faq { padding: 6rem 0; background-color: var(--bg-page); border-top: 1px solid var(--line); }
+      .faq-list { max-width: 780px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+      .faq-item { background-color: var(--bg-soft); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+      .faq-item summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 22px; font-weight: 700; font-size: 1rem; color: var(--on-deep); transition: border-color 0.2s ease; }
+      .faq-chevron { width: 16px; height: 16px; color: var(--gold); flex: none; transition: transform 0.25s ease; }
+      .faq-item[open] .faq-chevron { transform: rotate(180deg); }
+      .faq-answer { padding: 0 22px 18px; color: var(--ink-soft); font-size: 0.95rem; line-height: 1.65; }
+      header { position: sticky; top: 0; background-color: rgba(17, 17, 17, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); z-index: 1000; }
+      nav { display: flex; gap: 1.5rem; justify-content: space-between; align-items: center; height: var(--header-h); }
+      .logo { font-family: var(--font-display); font-size: clamp(1.2rem, 1.7vw, 1.9rem); font-weight: 900; color: var(--gold); text-transform: uppercase; letter-spacing: 1.5px; }
+      .nav-links { display: flex; gap: clamp(0.8rem, 1.6vw, 2.5rem); align-items: center; }
+      .hero { --cut: 7rem; position: relative; display: flex; align-items: center; min-height: calc(100vh - var(--chrome-h)); padding: 0; overflow: hidden; background-color: var(--bg-page); }
+      .hero-content { position: relative; z-index: 2; max-width: 40%; padding-block: 5rem; }
+      .hero-content h1 { font-size: clamp(2.75rem, 5vw, 5.25rem); font-weight: 900; margin-bottom: 1.75rem; }
+      .hero-media { position: absolute; top: 0; right: 0; bottom: 0; width: 50%; z-index: 1; }
+      .hero-slab { position: absolute; top: 0; right: 0; bottom: 0; left: -1.25rem; background-color: var(--gold); clip-path: polygon(7rem 0, 100% 0, 100% 100%, 0 100%); }
+      .hero-image { position: absolute; inset: 0; clip-path: polygon(7rem 0, 100% 0, 100% 100%, 0 100%); }
+      .about { padding: 8rem 0; background-color: var(--bg-soft); }
+      .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+      .about-image img { border-radius: 8px; width: 100%; height: 550px; }
+      .services { padding: 8rem 0; background-color: var(--bg-page); }
+      .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+      .service-card { background-color: var(--bg-soft); padding: 3.5rem 2.5rem; border-radius: 8px; border: 1px solid var(--line); }
+      .gallery { padding: 6rem 0; background-color: var(--bg-deep); border-top: 1px solid var(--line); }
+      .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+      .cta { position: relative; overflow: hidden; background-color: var(--bg-soft); padding: 8rem 0; text-align: center; border-top: 1px solid var(--line); }
+      .contact-map-layer { position: absolute; inset: 0; z-index: 0; }
+      .contact-fade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30, 30, 30, 0.88) 0%, rgba(30, 30, 30, 0.88) 100%); }
+      footer { background-color: var(--bg-deep); padding: 4rem 0; text-align: center; }
+      .menu-toggle { display: none; flex-direction: column; gap: 6px; cursor: pointer; }
+      .menu-toggle span { width: 30px; height: 3px; background-color: var(--on-deep); }
+      @media (max-width: 768px) {
+        .nav-links { position: absolute; top: var(--header-h); left: 0; width: 100%; background-color: var(--bg-deep-2); flex-direction: column; padding: 2rem 0; clip-path: polygon(0 0, 100% 0, 100% 0, 0 0); transition: clip-path 0.4s ease; }
+        .nav-links.active { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+        .menu-toggle { display: flex; }
+        .hero { display: block; }
+        .hero-content { max-width: none; }
+        .hero-media { position: relative; width: 100%; min-height: 300px; }
+        .about-grid, .services-grid, .gallery-grid { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="trial-banner" id="trialBanner">
+      <span id="trialBannerText">Este site modelo expira em 7 dias</span>
+    </div>
+
+    <header>
+      <div class="wrap">
+        <nav>
+          <div class="logo">LS Trainer</div>
+          <div class="nav-links">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#galeria">Resultados</a>
+            <a href="#faq">Dúvidas</a>
+            <a href="#contato" class="btn">Agendar</a>
+          </div>
+          <div class="menu-toggle"><span></span><span></span><span></span></div>
+        </nav>
+      </div>
+    </header>
+
+    <section id="inicio" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-content">
+          <h1>LS Trainer Personal Studio: Performance em Curitiba.</h1>
+          <p>Treino personalizado e focado em resultados reais, estruturado para respeitar sua individualidade e maximizar sua evolução física com acompanhamento profissional especializado.</p>
+          <div class="hero-actions">
+            <a href="#contato" class="btn">Agendar avaliação</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="hero-slab"></div>
+          <div class="hero-image">
+            <img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjW5zhnVq8ou0o4Y5h-xqM_OcMPAY3DGAL7fMJ-cw53VejbTkur0ztvnpePHAVUw_7bzNEQBSgLWjB4y4sUHX8ph7PeeQ4sL5ukEOWEQLM9SMzIlUQN7hW-j5dVGw16-5RH0mA=w1600" alt="Fachada do LS Trainer Personal Studio" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="about">
+      <div class="wrap about-grid">
+        <div class="about-image">
+          <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4OQNvNTx_RMRd0gdMrEywcliiNLy4cmkuEyKswv-KmnBtjx7IJa4wjpAA0y4LRcmqrYuiNaIF4M2pPIggtF1tDxkxYVOII_43QVIsqQgdWVWLqqVpYy9H6GpIsElO8B6qsbpK1rg=w1600" alt="Ambiente interno do LS Trainer Personal Studio" loading="lazy" />
+        </div>
+        <div class="about-content">
+          <h2>Excelência em Treinamento</h2>
+          <p>Localizado no Campo Comprido, o LS Trainer Personal Studio oferece um ambiente exclusivo voltado para quem busca qualidade técnica e foco total no objetivo.</p>
+          <p>Trabalhamos com periodização inteligente para garantir segurança e progresso constante. Seja qual for seu nível de condicionamento, aqui você encontra o suporte necessário para transformar seu corpo e sua saúde.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="services">
+      <div class="wrap">
+        <div class="section-header"><h2>Nossos Serviços</h2></div>
+        <div class="services-grid">
+          <div class="service-card"><h3>Avaliação física</h3><p>Consultar valores via WhatsApp.</p></div>
+          <div class="service-card"><h3>Treino personalizado</h3><p>Consultar valores via WhatsApp.</p></div>
+          <div class="service-card"><h3>Acompanhamento semanal</h3><p>Consultar valores via WhatsApp.</p></div>
+          <div class="service-card"><h3>Treino online</h3><p>Consultar valores via WhatsApp.</p></div>
+          <div class="service-card"><h3>Periodização</h3><p>Consultar valores via WhatsApp.</p></div>
+          <div class="service-card"><h3>Treino funcional</h3><p>Consultar valores via WhatsApp.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="gallery">
+      <div class="wrap gallery-grid">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4TLut-WBJEo0vg7z2gdE8_Z0ZN_QNLS6IJgL5Bmc_c3NX5dJLD2YzrKBoK1656uci0ZbE2CV1mDy0fMVTobISZMxtwO2R1tQBymsoZ8JZYEmnarD39Dc8sw_1lCPc8tE7ZTmIC=w1600" alt="LS Trainer Personal Studio — foto 3" loading="lazy">
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <div class="wrap">
+        <div class="section-header"><h2>Perguntas Frequentes</h2></div>
+        <div class="faq-list">
+          <details class="faq-item"><summary>Como agendar uma avaliação?</summary><div class="faq-answer"><p>Entre em contato pelo nosso WhatsApp para verificar disponibilidade e horários.</p></div></details>
+          <details class="faq-item"><summary>Quais serviços estão disponíveis?</summary><div class="faq-answer"><p>Oferecemos avaliação física, treino personalizado, acompanhamento semanal, treino online, periodização e treino funcional. Consulte detalhes pelo WhatsApp.</p></div></details>
+          <details class="faq-item"><summary>Qual o valor dos planos?</summary><div class="faq-answer"><p>Os valores variam conforme o serviço escolhido. Consulte pelo WhatsApp.</p></div></details>
+          <details class="faq-item"><summary>Como funciona o atendimento?</summary><div class="faq-answer"><p>Atendemos de forma personalizada. Para informações sobre modalidades e horários, consulte pelo WhatsApp.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="cta">
+      <div class="contact-map-layer"><iframe src="https://maps.google.com/maps?q=R.%20Prof.%20Jo%C3%A3o%20Falarz%2C%201765%20-%20Loja%202%20-%20Campo%20Comprido%2C%20Curitiba%20-%20PR%2C%2081280-270&amp;hl=pt-BR&amp;z=15&amp;output=embed" title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><div class="contact-fade"></div></div>
+      <div class="wrap">
+        <h2>Fale Conosco</h2>
+        <ul class="contact-list">
+          <li>(41) 99675-2266</li>
+          <li>R. Prof. João Falarz, 1765 - Loja 2 - Campo Comprido, Curitiba - PR, 81280-270</li>
+        </ul>
+        <a href="https://wa.me/5541996752266" class="btn">Agendar pelo WhatsApp</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <div class="logo" style="margin-bottom: 1rem">LS Trainer</div>
+        <p>&copy; 2026 LS Trainer Personal Studio. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script>
+      function setChromeHeight() {
+        const banner = document.getElementById("trialBanner");
+        const header = document.querySelector("header");
+        const total = (banner ? banner.offsetHeight : 0) + (header ? header.offsetHeight : 0);
+        document.documentElement.style.setProperty("--chrome-h", total + "px");
+      }
+      setChromeHeight();
+      window.addEventListener("resize", setChromeHeight);
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector(".nav-links");
+      menuToggle.addEventListener("click", () => {
+        menuToggle.classList.toggle("active");
+        navLinks.classList.toggle("active");
+      });
+      document.querySelectorAll(".nav-links a").forEach(link => {
+        link.addEventListener("click", () => {
+          menuToggle.classList.remove("active");
+          navLinks.classList.remove("active");
+        });
+      });
+    </script>
+  </body>
+</html>

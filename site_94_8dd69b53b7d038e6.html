@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="webpro-modelo" content="b" />
+<title>Barbearia Monarka Bueno – barbearia</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%231E2F4A%22/><path d=%22M11 6v20M21 6v20%22 stroke=%22%23B8322A%22 stroke-width=%224%22/></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #f3f4f1;
+    --panel: #ffffff;
+    --ink: #16202e;
+    --ink-2: #4a5566;
+    --muted: #7a8492;
+    --navy: #1e2f4a;
+    --navy-2: #27395a;
+    --gold: #b8322a;
+    --gold-soft: #f4e1de;
+    --line: rgba(22, 32, 46, 0.1);
+    --line-2: rgba(22, 32, 46, 0.18);
+    --sans: "Bricolage Grotesque", "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, monospace;
+    --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.6; font-size: 17px; }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  img[src=""] { display: none; }
+  .wrap { width: min(1160px, 100% - 48px); margin: 0 auto; }
+
+  .trial-banner { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 8px 16px;
+    background: var(--navy); color: #dfe5ee; font: 500 13px/1.4 var(--mono); }
+  .trial-banner svg { width: 16px; height: 16px; flex: none; }
+
+  header { position: sticky; top: 0; z-index: 20; background: rgba(243, 244, 241, 0.94); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; gap: 32px; height: 72px; }
+  .logo { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 20px; letter-spacing: -0.01em; }
+  .poste { width: 8px; height: 28px; border-radius: 4px; flex: none;
+    background: repeating-linear-gradient(160deg, var(--gold) 0 5px, #fff 5px 9px, var(--navy) 9px 14px, #fff 14px 18px);
+    box-shadow: inset 0 0 0 1px var(--line-2); }
+  nav.links { display: flex; gap: 28px; margin-left: auto; font-size: 15px; color: var(--ink-2); }
+  nav.links a:hover { color: var(--ink); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 24px; border-radius: 10px;
+    background: var(--navy); color: #fff; font-weight: 500; font-size: 16px;
+    transition: background-color 0.2s var(--ease), transform 0.2s var(--ease); }
+  .btn:hover { background: var(--navy-2); }
+  .btn:active { transform: scale(0.98); }
+  .btn svg { width: 18px; height: 18px; }
+  .btn-quieto { display: inline-flex; align-items: center; height: 48px; padding: 0 4px; color: var(--ink-2); font-weight: 500;
+    border-bottom: 1px solid var(--line-2); border-radius: 0; }
+  .btn-quieto:hover { color: var(--ink); }
+  header .btn { height: 40px; padding: 0 16px; font-size: 15px; }
+  .menu-btn { display: none; margin-left: auto; width: 40px; height: 40px; border: 1px solid var(--line-2); border-radius: 10px;
+    background: none; cursor: pointer; align-items: center; justify-content: center; flex-direction: column; gap: 5px; }
+  .menu-btn span { width: 16px; height: 1.5px; background: var(--ink); }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+  .hero { padding: 72px 0 96px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 64px; align-items: center; }
+  .rotulo { font: 500 13px/1 var(--mono); color: var(--gold); display: flex; align-items: center; gap: 10px; }
+  .rotulo::before { content: ""; width: 24px; height: 1px; background: currentColor; }
+  h1 { font-size: clamp(44px, 5.6vw, 76px); line-height: 1.02; font-weight: 600; letter-spacing: -0.03em; margin: 24px 0; }
+  .hero p.lede { font-size: 19px; color: var(--ink-2); max-width: 30ch; }
+  .acoes { display: flex; gap: 24px; align-items: center; margin-top: 40px; flex-wrap: wrap; }
+  .hero-foto { position: relative; aspect-ratio: 4 / 5; border-radius: 16px; overflow: hidden; background: var(--navy);
+    box-shadow: 0 24px 48px -24px rgba(22, 32, 46, 0.45); }
+  .hero-foto img { width: 100%; height: 100%; object-fit: cover; }
+  .hero-foto .faixa { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; gap: 16px;
+    padding: 16px 20px; background: rgba(22, 32, 46, 0.82); color: #e6ebf2; font: 400 13px/1.4 var(--mono); }
+
+  .numeros { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--panel); }
+  .numeros .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+  .numeros div.n { padding: 32px 24px; border-left: 1px solid var(--line); }
+  .numeros div.n:first-child { border-left: 0; }
+  .numeros strong { display: block; font-size: 40px; font-weight: 500; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .numeros span { color: var(--muted); font-size: 15px; }
+
+  section.bloco { padding: 112px 0; }
+  .cab { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 48px; flex-wrap: wrap; }
+  h2 { font-size: clamp(34px, 4vw, 52px); line-height: 1.08; font-weight: 600; letter-spacing: -0.025em; max-width: 18ch; margin-top: 16px; }
+  .cab p { color: var(--ink-2); max-width: 40ch; }
+
+  .menu-servicos { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 8px 32px; }
+  .linha { display: grid; grid-template-columns: 48px auto 1fr auto; align-items: baseline; gap: 16px; padding: 24px 0;
+    border-bottom: 1px solid var(--line); }
+  .linha:last-child { border-bottom: 0; }
+  .linha .num { font: 500 14px var(--mono); color: var(--gold); }
+  .linha h3 { font-size: 22px; font-weight: 500; letter-spacing: -0.01em; }
+  .linha .pontos { border-bottom: 2px dotted var(--line-2); transform: translateY(-6px); }
+  .linha .nota { font: 400 14px var(--mono); color: var(--muted); text-align: right; }
+  .linha p { grid-column: 2 / -1; color: var(--ink-2); font-size: 16px; margin-top: -8px; }
+
+  .sobre .wrap { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 72px; align-items: center; }
+  .sobre-foto { aspect-ratio: 1; border-radius: 16px; overflow: hidden; background: var(--navy); }
+  .sobre-foto img { width: 100%; height: 100%; object-fit: cover; }
+  .sobre p { color: var(--ink-2); margin-top: 20px; max-width: 52ch; }
+  .itens { list-style: none; margin-top: 32px; display: grid; gap: 12px; }
+  .itens li { display: flex; gap: 12px; align-items: center; color: var(--ink); }
+  .itens svg { width: 18px; height: 18px; color: var(--gold); flex: none; }
+
+  .gallery-section { background: var(--navy); color: #fff; }
+  .gallery-section h2 { color: #fff; }
+  .gallery-section .rotulo { color: #f0b3ac; }
+  .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .gallery-grid > img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; }
+
+  .faq .wrap { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; }
+  .faq-list { border-top: 1px solid var(--line-2); }
+  .faq-item { border-bottom: 1px solid var(--line-2); }
+  .faq-item summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 16px; align-items: center;
+    padding: 24px 0; font-size: 19px; font-weight: 500; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-chevron { width: 18px; height: 18px; color: var(--muted); flex: none; transition: transform 0.2s var(--ease); }
+  .faq-item[open] .faq-chevron { transform: rotate(180deg); }
+  .faq-answer { padding: 0 0 24px; color: var(--ink-2); max-width: 60ch; }
+
+  .contact { padding: 0 0 112px; }
+  .contato-card { display: grid; grid-template-columns: 1fr 1fr; background: var(--panel); border: 1px solid var(--line);
+    border-radius: 20px; overflow: hidden; }
+  .contato-texto { padding: 56px; }
+  .contact-list { list-style: none; margin: 32px 0 40px; display: grid; gap: 16px; }
+  .contact-list li { display: flex; gap: 12px; align-items: flex-start; color: var(--ink-2); }
+  .contact-list svg { width: 18px; height: 18px; margin-top: 4px; color: var(--ink); flex: none; }
+  .contact-map-layer { position: relative; min-height: 360px; background: #e4e7ec; }
+  .contact-map-layer iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: grayscale(0.4); }
+  .contact-fade { position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 0 0 1px var(--line); }
+
+  footer { border-top: 1px solid var(--line); padding: 32px 0; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .redes { display: flex; align-items: center; gap: 16px; }
+  .redes svg { width: 18px; height: 18px; }
+
+  @media (max-width: 900px) {
+    body { font-size: 16px; }
+    .wrap { width: min(1160px, 100% - 40px); }
+    nav.links, header .btn { display: none; }
+    .menu-btn { display: flex; }
+    nav.links.aberto { display: flex; position: absolute; top: 72px; left: 0; right: 0; flex-direction: column; gap: 0;
+      background: var(--bg); border-bottom: 1px solid var(--line); padding: 8px 20px 16px; }
+    nav.links.aberto a { padding: 12px 0; border-bottom: 1px solid var(--line); }
+    .hero { padding: 40px 0 72px; }
+    .hero .wrap, .sobre .wrap, .faq .wrap, .contato-card { grid-template-columns: 1fr; gap: 40px; }
+    .hero-foto { aspect-ratio: 4 / 4.4; }
+    section.bloco { padding: 80px 0; }
+    .menu-servicos { padding: 4px 20px; }
+    .linha { grid-template-columns: 36px 1fr; }
+    .linha .pontos, .linha .nota { display: none; }
+    .linha p { grid-column: 2; margin-top: -4px; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .contato-texto { padding: 32px 24px; }
+    .contact-map-layer { min-height: 280px; }
+    .numeros div.n { border-left: 0; border-top: 1px solid var(--line); padding: 24px 0; }
+    .numeros div.n:first-child { border-top: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="trial-banner" id="trialBanner">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
+  <span id="trialBannerText">Este site modelo expira em 7 dias</span>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio"><span class="poste" aria-hidden="true"></span>Barbearia Monarka Bueno</a>
+    <nav class="links" id="menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">A casa</a>
+      <a href="#galeria">Fotos</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn" href="https://wa.me/5562984354115">Agendar</a>
+    <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="rotulo">barbearia</span>
+      <h1>Estilo e precisão para o seu visual no St. Bueno</h1>
+      <p class="lede">A Barbearia Monarka Bueno oferece um atendimento especializado para quem busca excelência em cortes e cuidados masculinos. Conheça nosso espaço na R. T-36, no St. Bueno em Goiânia e renove seu estilo com quem entende do assunto.</p>
+      <div class="acoes">
+        <a class="btn" href="https://wa.me/5562984354115">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a class="btn-quieto" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+    <div class="hero-foto">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Whm5w1WzOr69bhHjuyC4iWTpaAWfG0k8EYziNNPKP1mqDqrOw21L3jVAVeAAgCfSSJlwO636O8o1iTC9WkbPMLfpIvBuJZ-AmGmKoxijEs0FUfBhxoJTGveYQw3JHYIUfmHm9XvjNu-O4_G=w1600" alt="Fachada e ambiente da Barbearia Monarka Bueno" />
+      <div class="faixa"><span>Barbearia Monarka Bueno</span><span>corte e barba</span></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="bloco" id="servicos">
+  <div class="wrap">
+    <div class="cab">
+      <div><span class="rotulo">Serviços</span><h2>O cuidado que você merece</h2></div>
+      <p>Confira nossas opções de atendimento. Valores e horários disponíveis exclusivamente pelo WhatsApp.</p>
+    </div>
+    <div class="menu-servicos">
+      <div class="linha"><span class="num">01</span><h3>Corte clássico</h3><span class="pontos"></span><span class="nota">Consulte</span>
+        <p>Corte tradicional executado com técnica e precisão.</p></div>
+      <div class="linha"><span class="num">02</span><h3>Barba completa</h3><span class="pontos"></span><span class="nota">Consulte</span>
+        <p>Alinhamento e tratamento para uma barba impecável.</p></div>
+      <div class="linha"><span class="num">03</span><h3>Corte + barba</h3><span class="pontos"></span><span class="nota">Consulte</span>
+        <p>O combo completo para renovar o visual em uma única visita.</p></div>
+      <div class="linha"><span class="num">04</span><h3>Sobrancelha</h3><span class="pontos"></span><span class="nota">Consulte</span>
+        <p>Design de sobrancelha para um olhar mais marcante e limpo.</p></div>
+      <div class="linha"><span class="num">05</span><h3>Tratamento capilar</h3><span class="pontos"></span><span class="nota">Consulte</span>
+        <p>Cuidados específicos para a saúde e hidratação dos seus fios.</p></div>
+      <div class="linha"><span class="num">06</span><h3>Coloração</h3><span class="pontos"></span><span class="nota">Consulte</span>
+        <p>Aplicação profissional de cor para o seu cabelo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco sobre" id="sobre" style="padding-top: 0">
+  <div class="wrap">
+    <div class="sobre-foto"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6g9wUWu52m3z4LJNaBqIP2A1XSWNUavxVSecujkTMvJuPN-VTZeQKOnMilRqQ-4ihszxSJROUelRyYmB_XjukfyoEs5Rd4S52ZY3qEYUZ7kC08crHIsPnn1M230pn6OaDSRNqERGqX3gOr=w1600" alt="Ambiente interno da Barbearia Monarka Bueno" loading="lazy" /></div>
+    <div>
+      <span class="rotulo">A casa</span>
+      <h2>Tradição e estilo em Goiânia</h2>
+      <p>A Barbearia Monarka Bueno é o seu ponto de encontro no St. Bueno. Focados em oferecer um ambiente confortável e um atendimento de qualidade, unimos técnicas modernas à tradição da barbearia clássica.</p>
+      <ul class="itens">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Atendimento especializado</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Ambiente preparado para você</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Técnicas de corte e barba</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="bloco gallery-section">
+  <div class="wrap">
+    <div class="cab"><div><span class="rotulo">Fotos</span><h2>Detalhes do nosso espaço</h2></div></div>
+    <div class="gallery-grid">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6GbpiFX6ldWyj6_rQ0C-35SgjSJ_1dKftbOM_qJ63ZYjvpPK1lNdIqz0NWgVz-iH0G5NlQg9EpM4IJNhgpYnkOeM1h3G82CaEOXEXxlaHYjoOOqldvMNRZXz4B3PEkgDDLm8HzJoXdSKnw=w1600" alt="Barbearia Monarka Bueno — foto 3" loading="lazy" />
+    </div>
+  </div>
+</section>
+
+
+
+<section class="bloco faq" id="faq">
+  <div class="wrap">
+    <div><span class="rotulo">Dúvidas</span><h2>Perguntas frequentes</h2></div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Como faço para agendar meu horário?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="faq-answer"><p>Para agendar um horário na Barbearia Monarka Bueno, basta entrar em contato pelo nosso WhatsApp. Consulte disponibilidade de agenda e serviços.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Quais os preços dos serviços?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="faq-answer"><p>Para saber os valores dos serviços de corte, barba e tratamentos, consulte pelo WhatsApp.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Quais as formas de pagamento aceitas?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="faq-answer"><p>Consulte as formas de pagamento disponíveis na Barbearia Monarka Bueno pelo nosso WhatsApp.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Qual o horário de funcionamento?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="faq-answer"><p>O nosso horário de funcionamento pode ser consultado diretamente pelo WhatsApp.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <div class="wrap">
+    <div class="contato-card">
+      <div class="contato-texto">
+        <span class="rotulo">Contato</span>
+        <h2>Entre em contato</h2>
+        <ul class="contact-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg>(62) 98435-4115</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>R. T-36, Qd. 159 - Lt 11, Sala 1 - St. Bueno, Goiânia - GO, 74230-050</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span>Horários: consulte pelo WhatsApp</span></li>
+        </ul>
+        <a class="btn" href="https://wa.me/5562984354115">Chamar no WhatsApp</a>
+      </div>
+      <div class="contact-map-layer" aria-hidden="true">
+        <iframe src="https://maps.google.com/maps?q=R.%20T-36%2C%20Qd.%20159%20-%20Lt%2011%2C%20Sala%201%20-%20St.%20Bueno%2C%20Goi%C3%A2nia%20-%20GO%2C%2074230-050&amp;hl=pt-BR&amp;z=15&amp;output=embed" title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <div class="contact-fade"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Barbearia Monarka Bueno</span>
+    <span class="redes">
+      barbearia
+    </span>
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.querySelector(".menu-btn");
+  const menu = document.getElementById("menu");
+  menuBtn.addEventListener("click", () => {
+    menuBtn.setAttribute("aria-expanded", menu.classList.toggle("aberto"));
+  });
+  menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => {
+    menu.classList.remove("aberto");
+    menuBtn.setAttribute("aria-expanded", "false");
+  }));
+</script>
+</body>
+</html>
